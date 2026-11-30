@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 20:53:58",
-  "updated_at": "2026-11-29 20:53:58",
+  "generated_at": "2026-11-30 08:59:17",
+  "updated_at": "2026-11-30 08:59:17",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 80,
   "funds": [
@@ -263,10 +263,10 @@
       "name": "华夏纳斯达克100ETF发起式联接(QDII)A",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 1.7907,
-      "nav_date": "2026-11-26",
-      "nav_chg": -0.18,
+      "redeem": "开放",
+      "nav": 1.8333,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.38,
       "return_1m": -10.47,
       "return_6m": -13.68,
       "return_1y": -1.77,
@@ -284,6 +284,11 @@
       "tracking_error": 2.51,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -377,11 +382,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -390,15 +390,15 @@
       "name": "华夏纳斯达克100ETF发起式联接(QDII)A美元现汇",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 0.2689,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.04,
-      "return_1m": -10.34,
-      "return_6m": -12.04,
-      "return_1y": 4.43,
-      "return_3y": 56.98,
-      "return_since": 71.16,
+      "redeem": "开放",
+      "nav": 0.2755,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.45,
+      "return_1m": -9.26,
+      "return_6m": -9.79,
+      "return_1y": 6.99,
+      "return_3y": 60.45,
+      "return_since": 75.37,
       "inception_date": "2022-04-13",
       "fund_size": 3.26,
       "fund_size_date": "2026-09-30",
@@ -411,6 +411,11 @@
       "tracking_error": 1.28,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -504,11 +509,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -517,10 +517,10 @@
       "name": "华夏纳斯达克100ETF发起式联接(QDII)C",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 1.7661,
-      "nav_date": "2026-11-26",
-      "nav_chg": -0.18,
+      "redeem": "开放",
+      "nav": 1.8081,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.38,
       "return_1m": -10.49,
       "return_6m": -13.8,
       "return_1y": -2.06,
@@ -538,6 +538,11 @@
       "tracking_error": 2.51,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -629,11 +634,6 @@
         },
         {
           "date": "2026-11-02",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -2549,10 +2549,10 @@
       "name": "嘉实纳斯达克100ETF发起联接(QDII)A人民币",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 1.9192,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.02,
+      "redeem": "开放",
+      "nav": 1.9659,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.43,
       "return_1m": -10.39,
       "return_6m": -13.3,
       "return_1y": -1.05,
@@ -2570,6 +2570,11 @@
       "tracking_error": 1.6,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -2663,11 +2668,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2676,10 +2676,10 @@
       "name": "嘉实纳斯达克100ETF发起联接(QDII)A美元现汇",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 0.286,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.0,
+      "redeem": "开放",
+      "nav": 0.2931,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.48,
       "return_1m": -10.32,
       "return_6m": -11.78,
       "return_1y": 4.38,
@@ -2697,6 +2697,11 @@
       "tracking_error": 1.31,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -2790,11 +2795,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2803,10 +2803,10 @@
       "name": "嘉实纳斯达克100ETF发起联接(QDII)C人民币",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 1.8963,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.02,
+      "redeem": "开放",
+      "nav": 1.9424,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.43,
       "return_1m": -10.42,
       "return_6m": -13.41,
       "return_1y": -1.29,
@@ -2824,6 +2824,11 @@
       "tracking_error": 1.59,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -2917,11 +2922,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2930,10 +2930,10 @@
       "name": "嘉实纳斯达克100ETF发起联接(QDII)C美元现汇",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 0.2826,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.0,
+      "redeem": "开放",
+      "nav": 0.2896,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.48,
       "return_1m": -10.34,
       "return_6m": -11.88,
       "return_1y": 4.13,
@@ -2951,6 +2951,11 @@
       "tracking_error": 1.33,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -3044,11 +3049,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -3057,10 +3057,10 @@
       "name": "嘉实纳斯达克100ETF发起联接(QDII)I人民币",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 1.9017,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.02,
+      "redeem": "开放",
+      "nav": 1.948,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.43,
       "return_1m": -10.4,
       "return_6m": -13.35,
       "return_1y": -1.15,
@@ -3078,6 +3078,11 @@
       "tracking_error": 1.6,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -3169,11 +3174,6 @@
         },
         {
           "date": "2026-11-02",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -4834,15 +4834,15 @@
       "code": "539001",
       "name": "建信纳斯达克100指数(QDII)A人民币",
       "index_key": "nasdaq100",
-      "status": "暂停",
-      "redeem": "暂停",
+      "status": "限大额",
+      "redeem": "开放",
       "nav": 3.0487,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.0,
-      "return_1m": -10.19,
-      "return_6m": -13.45,
-      "return_1y": -2.41,
-      "return_3y": 50.64,
+      "nav_date": "2026-11-25",
+      "nav_chg": -0.66,
+      "return_1m": -9.3,
+      "return_6m": -12.13,
+      "return_1y": -1.74,
+      "return_3y": 50.52,
       "return_since": 204.87,
       "inception_date": "2010-09-13",
       "fund_size": 43.74,
@@ -4855,11 +4855,6 @@
       "limit_amount": 10.0,
       "tracking_error": 2.27,
       "history": [
-        {
-          "date": "2026-11-26",
-          "status": "暂停",
-          "redeem": "暂停"
-        },
         {
           "date": "2026-11-25",
           "status": "限大额",
@@ -4952,6 +4947,11 @@
         },
         {
           "date": "2026-10-30",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
+          "date": "2026-10-29",
           "status": "限大额",
           "redeem": "开放"
         }
@@ -5088,15 +5088,15 @@
       "code": "012752",
       "name": "建信纳斯达克100指数(QDII)C人民币",
       "index_key": "nasdaq100",
-      "status": "暂停",
-      "redeem": "暂停",
+      "status": "限大额",
+      "redeem": "开放",
       "nav": 2.948,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.0,
-      "return_1m": -10.21,
-      "return_6m": -13.57,
-      "return_1y": -2.7,
-      "return_3y": 49.27,
+      "nav_date": "2026-11-25",
+      "nav_chg": -0.66,
+      "return_1m": -9.33,
+      "return_6m": -12.26,
+      "return_1y": -2.02,
+      "return_3y": 49.14,
       "return_since": 70.45,
       "inception_date": "2021-09-22",
       "fund_size": 23.61,
@@ -5109,11 +5109,6 @@
       "limit_amount": 10.0,
       "tracking_error": 2.27,
       "history": [
-        {
-          "date": "2026-11-26",
-          "status": "暂停",
-          "redeem": "暂停"
-        },
         {
           "date": "2026-11-25",
           "status": "限大额",
@@ -5206,6 +5201,11 @@
         },
         {
           "date": "2026-10-30",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
+          "date": "2026-10-29",
           "status": "限大额",
           "redeem": "开放"
         }
@@ -5342,14 +5342,14 @@
       "code": "023422",
       "name": "建信纳斯达克100指数(QDII)D人民币",
       "index_key": "nasdaq100",
-      "status": "暂停",
-      "redeem": "暂停",
+      "status": "限大额",
+      "redeem": "开放",
       "nav": 2.9621,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.0,
-      "return_1m": -10.21,
-      "return_6m": -13.57,
-      "return_1y": -2.69,
+      "nav_date": "2026-11-25",
+      "nav_chg": -0.66,
+      "return_1m": -9.33,
+      "return_6m": -12.25,
+      "return_1y": -2.02,
       "return_3y": null,
       "return_since": 10.23,
       "inception_date": "2025-02-11",
@@ -5363,11 +5363,6 @@
       "limit_amount": 10.0,
       "tracking_error": 2.27,
       "history": [
-        {
-          "date": "2026-11-26",
-          "status": "暂停",
-          "redeem": "暂停"
-        },
         {
           "date": "2026-11-25",
           "status": "限大额",
@@ -5460,6 +5455,11 @@
         },
         {
           "date": "2026-10-30",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
+          "date": "2026-10-29",
           "status": "限大额",
           "redeem": "开放"
         }
@@ -6232,15 +6232,15 @@
       "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 3.9215,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.02,
-      "return_1m": -10.44,
-      "return_6m": -13.6,
-      "return_1y": -1.63,
-      "return_3y": 49.19,
-      "return_since": 292.11,
+      "redeem": "开放",
+      "nav": 4.0192,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.49,
+      "return_1m": -9.32,
+      "return_6m": -11.38,
+      "return_1y": 0.88,
+      "return_3y": 52.5,
+      "return_since": 301.88,
       "inception_date": "2017-06-22",
       "fund_size": 17.41,
       "fund_size_date": "2026-09-30",
@@ -6252,6 +6252,11 @@
       "limit_amount": 10.0,
       "tracking_error": 1.54,
       "history": [
+        {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-11-26",
           "status": "暂停",
@@ -6346,11 +6351,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -6359,10 +6359,10 @@
       "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(美元现汇)",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 0.5845,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.02,
+      "redeem": "开放",
+      "nav": 0.5992,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.51,
       "return_1m": -10.34,
       "return_6m": -12.07,
       "return_1y": 3.8,
@@ -6380,6 +6380,11 @@
       "tracking_error": 1.24,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -6473,11 +6478,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -6486,10 +6486,10 @@
       "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(人民币)",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 3.8497,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.01,
+      "redeem": "开放",
+      "nav": 3.9456,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.49,
       "return_1m": -10.46,
       "return_6m": -13.74,
       "return_1y": -1.94,
@@ -6507,6 +6507,11 @@
       "tracking_error": 1.54,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -6600,11 +6605,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -6613,10 +6613,10 @@
       "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(美元现汇)",
       "index_key": "nasdaq100",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 0.5738,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.0,
+      "redeem": "开放",
+      "nav": 0.5882,
+      "nav_date": "2026-11-27",
+      "nav_chg": 2.51,
       "return_1m": -10.36,
       "return_6m": -12.2,
       "return_1y": 3.48,
@@ -6634,6 +6634,11 @@
       "tracking_error": 1.24,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -6725,11 +6730,6 @@
         },
         {
           "date": "2026-11-02",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -7375,10 +7375,10 @@
       "name": "华夏标普500ETF发起式联接(QDII)A(人民币)",
       "index_key": "sp500",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 1.5893,
-      "nav_date": "2026-11-26",
-      "nav_chg": -0.18,
+      "redeem": "开放",
+      "nav": 1.6121,
+      "nav_date": "2026-11-27",
+      "nav_chg": 1.43,
       "return_1m": -6.09,
       "return_6m": -5.58,
       "return_1y": 0.28,
@@ -7396,6 +7396,11 @@
       "tracking_error": 2.21,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -7489,11 +7494,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7502,15 +7502,15 @@
       "name": "华夏标普500ETF发起式联接(QDII)A(美元)",
       "index_key": "sp500",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 0.2386,
-      "nav_date": "2026-11-26",
-      "nav_chg": 0.0,
-      "return_1m": -5.99,
-      "return_6m": -3.79,
-      "return_1y": 6.61,
-      "return_3y": 52.27,
-      "return_since": 63.87,
+      "redeem": "开放",
+      "nav": 0.2423,
+      "nav_date": "2026-11-27",
+      "nav_chg": 1.55,
+      "return_1m": -5.05,
+      "return_6m": -2.34,
+      "return_1y": 8.27,
+      "return_3y": 54.43,
+      "return_since": 66.41,
       "inception_date": "2023-05-21",
       "fund_size": 3.27,
       "fund_size_date": "2026-09-30",
@@ -7523,6 +7523,11 @@
       "tracking_error": 0.77,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -7616,11 +7621,6 @@
           "date": "2026-11-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7629,10 +7629,10 @@
       "name": "华夏标普500ETF发起式联接(QDII)C",
       "index_key": "sp500",
       "status": "暂停",
-      "redeem": "暂停",
-      "nav": 1.5725,
-      "nav_date": "2026-11-26",
-      "nav_chg": -0.18,
+      "redeem": "开放",
+      "nav": 1.5951,
+      "nav_date": "2026-11-27",
+      "nav_chg": 1.44,
       "return_1m": -6.11,
       "return_6m": -5.72,
       "return_1y": -0.02,
@@ -7650,6 +7650,11 @@
       "tracking_error": 2.22,
       "history": [
         {
+          "date": "2026-11-27",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-11-26",
           "status": "暂停",
           "redeem": "暂停"
@@ -7741,11 +7746,6 @@
         },
         {
           "date": "2026-11-02",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-10-30",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -10167,12 +10167,124 @@
   ],
   "recent_changes": [
     {
-      "date": "2026-11-26",
-      "field": "status",
-      "old_val": "限大额",
-      "new_val": "暂停",
-      "code": "539001",
-      "name": "建信纳斯达克100指数(QDII)A人民币"
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "161130",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "021838",
+      "name": "嘉实纳斯达克100ETF发起联接(QDII)I人民币"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "018066",
+      "name": "华夏标普500ETF发起式联接(QDII)A(美元)"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "018065",
+      "name": "华夏标普500ETF发起式联接(QDII)C"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "018064",
+      "name": "华夏标普500ETF发起式联接(QDII)A(人民币)"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "016535",
+      "name": "嘉实纳斯达克100ETF发起联接(QDII)C美元现汇"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "016534",
+      "name": "嘉实纳斯达克100ETF发起联接(QDII)A美元现汇"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "016533",
+      "name": "嘉实纳斯达克100ETF发起联接(QDII)C人民币"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "016532",
+      "name": "嘉实纳斯达克100ETF发起联接(QDII)A人民币"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "015518",
+      "name": "华夏纳斯达克100ETF发起式联接(QDII)A美元现汇"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "015300",
+      "name": "华夏纳斯达克100ETF发起式联接(QDII)C"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "015299",
+      "name": "华夏纳斯达克100ETF发起式联接(QDII)A"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "012871",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(美元现汇)"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "012870",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(人民币)"
+    },
+    {
+      "date": "2026-11-27",
+      "field": "redeem",
+      "old_val": "暂停",
+      "new_val": "开放",
+      "code": "003722",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(美元现汇)"
     },
     {
       "date": "2026-11-26",
@@ -10253,14 +10365,6 @@
       "new_val": "暂停",
       "code": "024237",
       "name": "博时纳斯达克100ETF发起式联接(QDII)I人民币"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "status",
-      "old_val": "限大额",
-      "new_val": "暂停",
-      "code": "023422",
-      "name": "建信纳斯达克100指数(QDII)D人民币"
     },
     {
       "date": "2026-11-26",
@@ -10701,94 +10805,6 @@
       "new_val": "暂停",
       "code": "012861",
       "name": "易方达标普500指数美元汇C"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "redeem",
-      "old_val": "开放",
-      "new_val": "暂停",
-      "code": "012860",
-      "name": "易方达标普500指数人民币C"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "status",
-      "old_val": "限大额",
-      "new_val": "暂停",
-      "code": "012752",
-      "name": "建信纳斯达克100指数(QDII)C人民币"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "status",
-      "old_val": "限大额",
-      "new_val": "暂停",
-      "code": "008971",
-      "name": "大成纳斯达克100ETF联接(QDII)C"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "status",
-      "old_val": "限大额",
-      "new_val": "暂停",
-      "code": "008401",
-      "name": "大成标普500等权重指数(QDII)C人民币"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "redeem",
-      "old_val": "开放",
-      "new_val": "暂停",
-      "code": "006480",
-      "name": "广发纳斯达克100ETF联接美元(QDII)C"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "redeem",
-      "old_val": "开放",
-      "new_val": "暂停",
-      "code": "006479",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)C"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "redeem",
-      "old_val": "开放",
-      "new_val": "暂停",
-      "code": "006075",
-      "name": "博时标普500ETF联接C"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "redeem",
-      "old_val": "开放",
-      "new_val": "暂停",
-      "code": "003722",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(美元现汇)"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "redeem",
-      "old_val": "开放",
-      "new_val": "暂停",
-      "code": "003718",
-      "name": "易方达标普500指数美元汇A"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "status",
-      "old_val": "限大额",
-      "new_val": "暂停",
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A"
-    },
-    {
-      "date": "2026-11-26",
-      "field": "redeem",
-      "old_val": "开放",
-      "new_val": "暂停",
-      "code": "000055",
-      "name": "广发纳斯达克100ETF联接美元(QDII)A"
     }
   ],
   "refresh_ms": 21600000,
@@ -10796,9 +10812,9 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-11-29 20:53:58",
+    "last_checked": "2026-11-30 08:59:17",
     "last_sent": null,
     "last_error": null,
-    "last_change_count": 0
+    "last_change_count": 18
   }
 }
