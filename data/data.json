@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13 04:57:17",
-  "updated_at": "2026-12-13 04:57:17",
+  "generated_at": "2026-12-13 22:14:09",
+  "updated_at": "2026-12-13 22:14:09",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 86,
   "funds": [
@@ -281,7 +281,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": 2.28,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-10",
@@ -1623,7 +1623,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": 1.69,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-10",
@@ -2061,7 +2061,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.51,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-10",
@@ -7449,7 +7449,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.76,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-10",
@@ -11194,7 +11194,7 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-13 04:57:17",
+    "last_checked": "2026-12-13 22:14:09",
     "last_sent": null,
     "last_error": null,
     "last_change_count": 0
