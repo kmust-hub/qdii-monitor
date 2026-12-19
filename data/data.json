@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 22:26:59",
-  "updated_at": "2026-12-18 22:26:59",
+  "generated_at": "2026-12-19 05:49:30",
+  "updated_at": "2026-12-19 05:49:30",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 89,
   "funds": [
@@ -27,7 +27,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": 5.0,
-      "tracking_error": 2.28,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -281,7 +281,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 2.28,
       "history": [
         {
           "date": "2026-12-17",
@@ -505,7 +505,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.0,
       "limit_amount": null,
-      "tracking_error": 1.31,
+      "tracking_error": 1.34,
       "history": [
         {
           "date": "2026-12-17",
@@ -1267,7 +1267,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": 5.0,
-      "tracking_error": 1.69,
+      "tracking_error": 1.7,
       "history": [
         {
           "date": "2026-12-17",
@@ -1394,7 +1394,7 @@
       "sales_fee": 0.25,
       "fee_total": 0.9,
       "limit_amount": 5.0,
-      "tracking_error": 1.69,
+      "tracking_error": 1.7,
       "history": [
         {
           "date": "2026-12-17",
@@ -1521,7 +1521,7 @@
       "sales_fee": 0.1,
       "fee_total": 0.75,
       "limit_amount": 5.0,
-      "tracking_error": 1.68,
+      "tracking_error": 1.69,
       "history": [
         {
           "date": "2026-12-17",
@@ -1648,7 +1648,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.69,
       "history": [
         {
           "date": "2026-12-17",
@@ -1730,7 +1730,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": 10.0,
-      "tracking_error": 1.51,
+      "tracking_error": 1.52,
       "history": [
         {
           "date": "2026-12-17",
@@ -1857,7 +1857,7 @@
       "sales_fee": 0.1,
       "fee_total": 0.75,
       "limit_amount": 10.0,
-      "tracking_error": 1.51,
+      "tracking_error": 1.52,
       "history": [
         {
           "date": "2026-12-17",
@@ -1984,7 +1984,7 @@
       "sales_fee": 0.01,
       "fee_total": 0.66,
       "limit_amount": null,
-      "tracking_error": 1.51,
+      "tracking_error": 1.52,
       "history": [
         {
           "date": "2026-12-17",
@@ -2111,7 +2111,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.51,
       "history": [
         {
           "date": "2026-12-17",
@@ -2178,7 +2178,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": null,
-      "tracking_error": 1.61,
+      "tracking_error": 1.62,
       "history": [
         {
           "date": "2026-12-17",
@@ -2305,7 +2305,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.65,
       "limit_amount": null,
-      "tracking_error": 1.32,
+      "tracking_error": 1.35,
       "history": [
         {
           "date": "2026-12-17",
@@ -2432,7 +2432,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.95,
       "limit_amount": null,
-      "tracking_error": 1.61,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-17",
@@ -2559,7 +2559,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.95,
       "limit_amount": null,
-      "tracking_error": 1.32,
+      "tracking_error": 1.35,
       "history": [
         {
           "date": "2026-12-17",
@@ -2686,7 +2686,7 @@
       "sales_fee": 0.15,
       "fee_total": 0.8,
       "limit_amount": null,
-      "tracking_error": 1.61,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-17",
@@ -2855,7 +2855,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": 100.0,
-      "tracking_error": 1.62,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-17",
@@ -2982,7 +2982,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": null,
-      "tracking_error": 1.34,
+      "tracking_error": 1.37,
       "history": [
         {
           "date": "2026-12-17",
@@ -3109,7 +3109,7 @@
       "sales_fee": 0.25,
       "fee_total": 0.85,
       "limit_amount": 100.0,
-      "tracking_error": 1.62,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-17",
@@ -3236,7 +3236,7 @@
       "sales_fee": 0.25,
       "fee_total": 0.85,
       "limit_amount": null,
-      "tracking_error": 1.36,
+      "tracking_error": 1.38,
       "history": [
         {
           "date": "2026-12-17",
@@ -3363,7 +3363,7 @@
       "sales_fee": 0.1,
       "fee_total": 0.7,
       "limit_amount": null,
-      "tracking_error": 1.62,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-17",
@@ -3871,7 +3871,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": 100.0,
-      "tracking_error": 1.6,
+      "tracking_error": 1.61,
       "history": [
         {
           "date": "2026-12-17",
@@ -3998,7 +3998,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.8,
       "limit_amount": 100.0,
-      "tracking_error": 1.6,
+      "tracking_error": 1.61,
       "history": [
         {
           "date": "2026-12-17",
@@ -4125,7 +4125,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.8,
       "limit_amount": null,
-      "tracking_error": 1.6,
+      "tracking_error": 1.61,
       "history": [
         {
           "date": "2026-12-17",
@@ -4252,7 +4252,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.6,
       "history": [
         {
           "date": "2026-12-17",
@@ -4349,7 +4349,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": 10.0,
-      "tracking_error": 1.86,
+      "tracking_error": 1.87,
       "history": [
         {
           "date": "2026-12-17",
@@ -4476,7 +4476,7 @@
       "sales_fee": 0.25,
       "fee_total": 0.9,
       "limit_amount": 10.0,
-      "tracking_error": 1.86,
+      "tracking_error": 1.87,
       "history": [
         {
           "date": "2026-12-17",
@@ -4984,7 +4984,7 @@
       "sales_fee": 0.18,
       "fee_total": 0.86,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.01,
       "history": [
         {
           "date": "2026-12-17",
@@ -5335,7 +5335,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.5,
       "limit_amount": 10.0,
-      "tracking_error": 2.27,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -5462,7 +5462,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.2,
       "limit_amount": null,
-      "tracking_error": 2.1,
+      "tracking_error": 2.13,
       "history": [
         {
           "date": "2026-12-17",
@@ -5589,7 +5589,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": 10.0,
-      "tracking_error": 2.27,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -5716,7 +5716,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": null,
-      "tracking_error": 2.08,
+      "tracking_error": 2.11,
       "history": [
         {
           "date": "2026-12-17",
@@ -5843,7 +5843,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": 10.0,
-      "tracking_error": 2.27,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -5970,7 +5970,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.88,
       "limit_amount": 10.0,
-      "tracking_error": null,
+      "tracking_error": 2.27,
       "history": [
         {
           "date": "2026-12-17",
@@ -6281,7 +6281,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": 0.0,
-      "tracking_error": 2.1,
+      "tracking_error": 2.14,
       "history": [
         {
           "date": "2026-12-17",
@@ -6408,7 +6408,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.9,
       "limit_amount": 10.0,
-      "tracking_error": 2.1,
+      "tracking_error": 2.14,
       "history": [
         {
           "date": "2026-12-17",
@@ -6535,7 +6535,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.8,
       "limit_amount": null,
-      "tracking_error": 1.84,
+      "tracking_error": 1.9,
       "history": [
         {
           "date": "2026-12-17",
@@ -6662,7 +6662,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.9,
       "limit_amount": null,
-      "tracking_error": 1.84,
+      "tracking_error": 1.9,
       "history": [
         {
           "date": "2026-12-17",
@@ -6789,7 +6789,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": 10.0,
-      "tracking_error": 1.56,
+      "tracking_error": 1.57,
       "history": [
         {
           "date": "2026-12-17",
@@ -6916,7 +6916,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": null,
-      "tracking_error": 1.26,
+      "tracking_error": 1.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -7043,7 +7043,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.9,
       "limit_amount": 10.0,
-      "tracking_error": 1.56,
+      "tracking_error": 1.57,
       "history": [
         {
           "date": "2026-12-17",
@@ -7170,7 +7170,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.9,
       "limit_amount": null,
-      "tracking_error": 1.26,
+      "tracking_error": 1.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -7678,7 +7678,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.76,
       "history": [
         {
           "date": "2026-12-17",
@@ -7775,7 +7775,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": null,
-      "tracking_error": 1.45,
+      "tracking_error": 1.46,
       "history": [
         {
           "date": "2026-12-17",
@@ -7902,7 +7902,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.77,
       "limit_amount": null,
-      "tracking_error": 1.53,
+      "tracking_error": 1.54,
       "history": [
         {
           "date": "2026-12-17",
@@ -8156,7 +8156,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.95,
       "limit_amount": null,
-      "tracking_error": 0.79,
+      "tracking_error": 0.8,
       "history": [
         {
           "date": "2026-12-17",
@@ -8410,7 +8410,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.3,
       "limit_amount": 100.0,
-      "tracking_error": 1.27,
+      "tracking_error": 1.28,
       "history": [
         {
           "date": "2026-12-17",
@@ -8664,7 +8664,7 @@
       "sales_fee": 0.01,
       "fee_total": 0.81,
       "limit_amount": null,
-      "tracking_error": 1.27,
+      "tracking_error": 1.28,
       "history": [
         {
           "date": "2026-12-17",
@@ -8791,7 +8791,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.27,
       "history": [
         {
           "date": "2026-12-17",
@@ -8833,7 +8833,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.0,
       "limit_amount": null,
-      "tracking_error": 0.77,
+      "tracking_error": 0.79,
       "history": [
         {
           "date": "2026-12-17",
@@ -8960,7 +8960,7 @@
       "sales_fee": 0.35,
       "fee_total": 1.15,
       "limit_amount": null,
-      "tracking_error": 0.77,
+      "tracking_error": 0.79,
       "history": [
         {
           "date": "2026-12-17",
@@ -9468,7 +9468,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.7,
       "limit_amount": null,
-      "tracking_error": 1.2,
+      "tracking_error": 1.21,
       "history": [
         {
           "date": "2026-12-17",
@@ -9722,7 +9722,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.5,
       "limit_amount": null,
-      "tracking_error": 1.21,
+      "tracking_error": 1.22,
       "history": [
         {
           "date": "2026-12-17",
@@ -9849,7 +9849,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": 0.0,
-      "tracking_error": 1.57,
+      "tracking_error": 1.6,
       "history": [
         {
           "date": "2026-12-17",
@@ -9976,7 +9976,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.95,
       "limit_amount": 10.0,
-      "tracking_error": 1.57,
+      "tracking_error": 1.6,
       "history": [
         {
           "date": "2026-12-17",
@@ -10103,7 +10103,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.85,
       "limit_amount": null,
-      "tracking_error": 1.25,
+      "tracking_error": 1.31,
       "history": [
         {
           "date": "2026-12-17",
@@ -10230,7 +10230,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.85,
       "limit_amount": null,
-      "tracking_error": 1.25,
+      "tracking_error": 1.31,
       "history": [
         {
           "date": "2026-12-17",
@@ -10484,7 +10484,7 @@
       "sales_fee": 0.35,
       "fee_total": 1.35,
       "limit_amount": 10.0,
-      "tracking_error": 1.24,
+      "tracking_error": 1.25,
       "history": [
         {
           "date": "2026-12-17",
@@ -10611,7 +10611,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.5,
       "limit_amount": null,
-      "tracking_error": 0.88,
+      "tracking_error": 0.89,
       "history": [
         {
           "date": "2026-12-17",
@@ -10738,7 +10738,7 @@
       "sales_fee": 0.35,
       "fee_total": 1.35,
       "limit_amount": null,
-      "tracking_error": 0.87,
+      "tracking_error": 0.89,
       "history": [
         {
           "date": "2026-12-17",
@@ -11490,7 +11490,7 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-18 22:26:59",
+    "last_checked": "2026-12-19 05:49:30",
     "last_sent": null,
     "last_error": null,
     "last_change_count": 0
