@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21 06:16:34",
-  "updated_at": "2026-12-21 06:16:34",
+  "generated_at": "2026-12-21 16:10:28",
+  "updated_at": "2026-12-21 16:10:28",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
-  "fund_count": 89,
+  "fund_count": 90,
   "funds": [
     {
       "code": "019441",
@@ -10,14 +10,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.5607,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.39,
-      "return_6m": -7.79,
-      "return_1y": 5.87,
-      "return_3y": 41.27,
-      "return_since": 56.07,
+      "nav": 1.5827,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
+      "return_1m": 2.42,
+      "return_6m": -8.67,
+      "return_1y": 5.86,
+      "return_3y": 42.53,
+      "return_since": 58.27,
       "inception_date": "2023-09-26",
       "fund_size": 14.86,
       "fund_size_date": "2026-09-30",
@@ -30,6 +30,11 @@
       "tracking_error": 2.29,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -123,11 +128,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -137,14 +137,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.5497,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.37,
-      "return_6m": -7.88,
-      "return_1y": 5.67,
-      "return_3y": 40.33,
-      "return_since": 54.97,
+      "nav": 1.5715,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
+      "return_1m": 2.4,
+      "return_6m": -8.76,
+      "return_1y": 5.65,
+      "return_3y": 41.59,
+      "return_since": 57.15,
       "inception_date": "2023-09-26",
       "fund_size": 6.97,
       "fund_size_date": "2026-09-30",
@@ -157,6 +157,11 @@
       "tracking_error": 2.28,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -250,11 +255,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -264,14 +264,14 @@
       "index_key": "nasdaq100",
       "status": "开放",
       "redeem": "开放",
-      "nav": 1.5607,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
+      "nav": 1.5827,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": 1.24,
+      "return_since": 2.67,
       "inception_date": "2026-11-29",
       "fund_size": null,
       "fund_size_date": null,
@@ -281,8 +281,13 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": 2.29,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "开放",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "开放",
@@ -361,9 +366,9 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.8951,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.21,
+      "nav": 1.9203,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.33,
       "return_1m": 2.27,
       "return_6m": -7.64,
       "return_1y": 6.84,
@@ -381,6 +386,11 @@
       "tracking_error": 2.54,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -474,11 +484,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -488,9 +493,9 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2822,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.13,
+      "nav": 0.2865,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.52,
       "return_1m": 1.51,
       "return_6m": -7.05,
       "return_1y": 12.07,
@@ -508,6 +513,11 @@
       "tracking_error": 1.34,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -601,11 +611,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -615,9 +620,9 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.8687,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
+      "nav": 1.8936,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.33,
       "return_1m": 2.25,
       "return_6m": -7.78,
       "return_1y": 6.52,
@@ -635,6 +640,11 @@
       "tracking_error": 2.54,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -728,11 +738,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -742,14 +747,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 7.5223,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.42,
-      "return_1m": 1.46,
-      "return_6m": -9.71,
+      "nav": 7.636,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.59,
+      "return_6m": -10.59,
       "return_1y": 4.73,
-      "return_3y": 45.19,
-      "return_since": 652.23,
+      "return_3y": 46.56,
+      "return_since": 663.6,
       "inception_date": "2013-08-01",
       "fund_size": 63.39,
       "fund_size_date": "2026-09-30",
@@ -762,6 +767,11 @@
       "tracking_error": 0.98,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -853,11 +863,6 @@
         },
         {
           "date": "2026-11-23",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -869,14 +874,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.1213,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.37,
-      "return_1m": 1.54,
-      "return_6m": -8.35,
-      "return_1y": 10.18,
-      "return_3y": 53.52,
-      "return_since": 593.02,
+      "nav": 1.1387,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.55,
+      "return_1m": 2.68,
+      "return_6m": -9.16,
+      "return_1y": 10.23,
+      "return_3y": 55.14,
+      "return_since": 603.77,
       "inception_date": "2013-08-01",
       "fund_size": 63.39,
       "fund_size_date": "2026-09-30",
@@ -888,6 +893,11 @@
       "limit_amount": null,
       "tracking_error": 0.3,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -980,11 +990,6 @@
         },
         {
           "date": "2026-11-23",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -996,14 +1001,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.1213,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.37,
-      "return_1m": 1.54,
-      "return_6m": -8.35,
-      "return_1y": 10.18,
-      "return_3y": 53.52,
-      "return_since": 593.02,
+      "nav": 1.1387,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.55,
+      "return_1m": 2.68,
+      "return_6m": -9.16,
+      "return_1y": 10.23,
+      "return_3y": 55.14,
+      "return_since": 603.77,
       "inception_date": "2013-08-01",
       "fund_size": 63.39,
       "fund_size_date": "2026-09-30",
@@ -1015,6 +1020,11 @@
       "limit_amount": null,
       "tracking_error": 0.3,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -1109,11 +1119,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -1123,14 +1128,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 7.3631,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.42,
-      "return_1m": 1.45,
-      "return_6m": -9.8,
+      "nav": 7.4742,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.57,
+      "return_6m": -10.67,
       "return_1y": 4.53,
-      "return_3y": 44.32,
-      "return_since": 86.12,
+      "return_3y": 45.67,
+      "return_since": 88.93,
       "inception_date": "2022-02-21",
       "fund_size": 15.14,
       "fund_size_date": "2026-09-30",
@@ -1143,6 +1148,11 @@
       "tracking_error": 0.98,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -1236,11 +1246,38 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
+        }
+      ]
+    },
+    {
+      "code": "030911",
+      "name": "华安纳斯达克100ETF联接(QDII)T",
+      "index_key": "nasdaq100",
+      "status": null,
+      "redeem": null,
+      "nav": 7.636,
+      "nav_date": "2026-12-18",
+      "nav_chg": null,
+      "return_1m": null,
+      "return_6m": null,
+      "return_1y": null,
+      "return_3y": null,
+      "return_since": 0.0,
+      "inception_date": "2026-12-17",
+      "fund_size": null,
+      "fund_size_date": null,
+      "buy_fee": 0.0,
+      "mgmt_fee": 0.36,
+      "custody_fee": 0.2,
+      "sales_fee": 0.0,
+      "fee_total": 0.56,
+      "limit_amount": null,
+      "tracking_error": null,
+      "history": [
         {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
+          "date": "2026-12-18",
+          "status": null,
+          "redeem": null
         }
       ]
     },
@@ -1250,14 +1287,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.5255,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.32,
-      "return_6m": -8.46,
-      "return_1y": 5.32,
-      "return_3y": 37.3,
-      "return_since": 52.55,
+      "nav": 1.5477,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.46,
+      "return_1m": 2.4,
+      "return_6m": -9.25,
+      "return_1y": 5.36,
+      "return_3y": 38.58,
+      "return_since": 54.77,
       "inception_date": "2023-10-18",
       "fund_size": 8.12,
       "fund_size_date": "2026-09-30",
@@ -1270,6 +1307,11 @@
       "tracking_error": 1.7,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -1363,11 +1405,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -1377,14 +1414,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.5116,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.3,
-      "return_6m": -8.57,
-      "return_1y": 5.06,
-      "return_3y": 36.08,
-      "return_since": 51.16,
+      "nav": 1.5335,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.45,
+      "return_1m": 2.38,
+      "return_6m": -9.36,
+      "return_1y": 5.09,
+      "return_3y": 37.35,
+      "return_since": 53.35,
       "inception_date": "2023-10-18",
       "fund_size": 6.03,
       "fund_size_date": "2026-09-30",
@@ -1397,6 +1434,11 @@
       "tracking_error": 1.7,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -1490,11 +1532,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -1504,14 +1541,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.5231,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.19,
-      "return_1m": 1.32,
-      "return_6m": -8.5,
-      "return_1y": 5.22,
+      "nav": 1.5451,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.44,
+      "return_1m": 2.39,
+      "return_6m": -9.3,
+      "return_1y": 5.24,
       "return_3y": null,
-      "return_since": 16.6,
+      "return_since": 18.28,
       "inception_date": "2024-11-25",
       "fund_size": 0.62,
       "fund_size_date": "2026-09-30",
@@ -1524,6 +1561,11 @@
       "tracking_error": 1.69,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -1617,11 +1659,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -1631,14 +1668,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.5255,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
+      "nav": 1.5477,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.46,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": 1.8,
+      "return_since": 3.28,
       "inception_date": "2026-11-29",
       "fund_size": null,
       "fund_size_date": null,
@@ -1648,8 +1685,13 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": 1.7,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "限大额",
@@ -1713,14 +1755,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 2.1138,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.43,
-      "return_6m": -8.67,
-      "return_1y": 5.17,
-      "return_3y": 45.71,
-      "return_since": 111.38,
+      "nav": 2.1435,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
+      "return_1m": 2.46,
+      "return_6m": -9.61,
+      "return_1y": 5.14,
+      "return_3y": 47.01,
+      "return_since": 114.35,
       "inception_date": "2022-11-28",
       "fund_size": 67.32,
       "fund_size_date": "2026-09-30",
@@ -1733,6 +1775,11 @@
       "tracking_error": 1.52,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -1826,11 +1873,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -1840,14 +1882,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 2.1037,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.42,
-      "return_6m": -8.71,
-      "return_1y": 5.07,
-      "return_3y": 45.13,
-      "return_since": 110.37,
+      "nav": 2.1334,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
+      "return_1m": 2.45,
+      "return_6m": -9.65,
+      "return_1y": 5.05,
+      "return_3y": 46.43,
+      "return_since": 113.34,
       "inception_date": "2022-11-28",
       "fund_size": 46.49,
       "fund_size_date": "2026-09-30",
@@ -1860,6 +1902,11 @@
       "tracking_error": 1.52,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -1953,11 +2000,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -1967,14 +2009,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 2.1137,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.43,
-      "return_6m": -8.68,
-      "return_1y": 5.15,
+      "nav": 2.1434,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
+      "return_1m": 2.46,
+      "return_6m": -9.62,
+      "return_1y": 5.12,
       "return_3y": null,
-      "return_since": 35.95,
+      "return_since": 37.86,
       "inception_date": "2024-03-19",
       "fund_size": 40.79,
       "fund_size_date": "2026-09-30",
@@ -1987,6 +2029,11 @@
       "tracking_error": 1.52,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -2080,11 +2127,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -2094,14 +2136,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 2.1138,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.19,
+      "nav": 2.1436,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": 1.98,
+      "return_since": 3.42,
       "inception_date": "2026-11-29",
       "fund_size": null,
       "fund_size_date": null,
@@ -2111,8 +2153,13 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.52,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "限大额",
@@ -2161,14 +2208,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.963,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.48,
-      "return_6m": -8.16,
-      "return_1y": 6.47,
-      "return_3y": 48.66,
-      "return_since": 96.3,
+      "nav": 1.9909,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.42,
+      "return_1m": 2.54,
+      "return_6m": -9.03,
+      "return_1y": 6.45,
+      "return_3y": 49.96,
+      "return_since": 99.09,
       "inception_date": "2022-07-25",
       "fund_size": 14.57,
       "fund_size_date": "2026-09-30",
@@ -2181,6 +2228,11 @@
       "tracking_error": 1.62,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -2274,11 +2326,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2288,14 +2335,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2926,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.13,
-      "return_1m": 1.56,
-      "return_6m": -6.79,
-      "return_1y": 12.02,
-      "return_3y": 57.14,
-      "return_since": 97.57,
+      "nav": 0.2969,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.47,
+      "return_1m": 2.63,
+      "return_6m": -7.57,
+      "return_1y": 12.04,
+      "return_3y": 58.77,
+      "return_since": 100.47,
       "inception_date": "2022-07-25",
       "fund_size": 14.57,
       "fund_size_date": "2026-09-30",
@@ -2308,6 +2355,11 @@
       "tracking_error": 1.35,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -2401,11 +2453,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2415,14 +2462,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.9357,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.46,
-      "return_6m": -8.29,
-      "return_1y": 6.15,
-      "return_3y": 47.4,
-      "return_since": 93.57,
+      "nav": 1.9632,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.42,
+      "return_1m": 2.52,
+      "return_6m": -9.16,
+      "return_1y": 6.13,
+      "return_3y": 48.7,
+      "return_since": 96.32,
       "inception_date": "2022-07-25",
       "fund_size": 6.69,
       "fund_size_date": "2026-09-30",
@@ -2435,6 +2482,11 @@
       "tracking_error": 1.63,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -2528,11 +2580,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2542,14 +2589,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2885,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.11,
-      "return_1m": 1.51,
-      "return_6m": -6.94,
-      "return_1y": 11.65,
-      "return_3y": 55.86,
-      "return_since": 94.8,
+      "nav": 0.2928,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.49,
+      "return_1m": 2.63,
+      "return_6m": -7.69,
+      "return_1y": 11.71,
+      "return_3y": 57.42,
+      "return_since": 97.7,
       "inception_date": "2022-07-25",
       "fund_size": 6.69,
       "fund_size_date": "2026-09-30",
@@ -2562,6 +2609,11 @@
       "tracking_error": 1.35,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -2655,11 +2707,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2669,14 +2716,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.9579,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.47,
-      "return_6m": -8.22,
-      "return_1y": 6.31,
+      "nav": 1.9857,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.42,
+      "return_1m": 2.52,
+      "return_6m": -9.1,
+      "return_1y": 6.29,
       "return_3y": null,
-      "return_since": 19.82,
+      "return_since": 21.52,
       "inception_date": "2025-05-12",
       "fund_size": 1.63,
       "fund_size_date": "2026-09-30",
@@ -2689,6 +2736,11 @@
       "tracking_error": 1.63,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -2782,11 +2834,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2796,14 +2843,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.963,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.19,
+      "nav": 1.9908,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.42,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": 4.19,
+      "return_since": 5.66,
       "inception_date": "2026-12-06",
       "fund_size": null,
       "fund_size_date": null,
@@ -2813,8 +2860,13 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.62,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -2838,14 +2890,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 2.015,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.52,
-      "return_6m": -7.96,
-      "return_1y": 6.65,
-      "return_3y": 44.64,
-      "return_since": 101.5,
+      "nav": 2.0442,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.45,
+      "return_1m": 2.61,
+      "return_6m": -8.81,
+      "return_1y": 6.67,
+      "return_3y": 45.98,
+      "return_since": 104.42,
       "inception_date": "2022-09-14",
       "fund_size": 19.89,
       "fund_size_date": "2026-09-30",
@@ -2857,6 +2909,11 @@
       "limit_amount": 100.0,
       "tracking_error": 1.63,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -2951,11 +3008,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -2965,14 +3017,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.3004,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.16,
-      "return_1m": 1.59,
-      "return_6m": -6.56,
-      "return_1y": 12.22,
-      "return_3y": 52.95,
-      "return_since": 107.03,
+      "nav": 0.3048,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.46,
+      "return_1m": 2.7,
+      "return_6m": -7.36,
+      "return_1y": 12.27,
+      "return_3y": 54.49,
+      "return_since": 110.06,
       "inception_date": "2022-09-14",
       "fund_size": 19.89,
       "fund_size_date": "2026-09-30",
@@ -2985,6 +3037,11 @@
       "tracking_error": 1.37,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -3078,11 +3135,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -3092,14 +3144,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.9907,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.5,
-      "return_6m": -8.08,
-      "return_1y": 6.39,
-      "return_3y": 43.52,
-      "return_since": 99.07,
+      "nav": 2.0196,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.45,
+      "return_1m": 2.59,
+      "return_6m": -8.92,
+      "return_1y": 6.41,
+      "return_3y": 44.85,
+      "return_since": 101.96,
       "inception_date": "2022-09-14",
       "fund_size": 15.39,
       "fund_size_date": "2026-09-30",
@@ -3112,6 +3164,11 @@
       "tracking_error": 1.63,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -3205,11 +3262,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -3219,14 +3271,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2967,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.14,
-      "return_1m": 1.57,
-      "return_6m": -6.7,
-      "return_1y": 11.92,
-      "return_3y": 51.69,
-      "return_since": 104.48,
+      "nav": 0.3012,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.52,
+      "return_1m": 2.69,
+      "return_6m": -7.47,
+      "return_1y": 12.01,
+      "return_3y": 53.36,
+      "return_since": 107.58,
       "inception_date": "2022-09-14",
       "fund_size": 15.39,
       "fund_size_date": "2026-09-30",
@@ -3239,6 +3291,11 @@
       "tracking_error": 1.38,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -3332,11 +3389,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -3346,14 +3398,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.9965,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.52,
-      "return_6m": -8.01,
-      "return_1y": 6.53,
+      "nav": 2.0255,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.45,
+      "return_1m": 2.6,
+      "return_6m": -8.85,
+      "return_1y": 6.55,
       "return_3y": null,
-      "return_since": 28.25,
+      "return_since": 30.11,
       "inception_date": "2024-07-18",
       "fund_size": 0.24,
       "fund_size_date": "2026-09-30",
@@ -3366,6 +3418,11 @@
       "tracking_error": 1.63,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -3459,11 +3516,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -3473,14 +3525,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 4.093,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.33,
-      "return_1m": 1.24,
-      "return_6m": -9.29,
-      "return_1y": 5.33,
-      "return_3y": -41.59,
-      "return_since": 309.3,
+      "nav": 4.155,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.34,
+      "return_6m": -10.18,
+      "return_1y": 5.27,
+      "return_3y": -41.05,
+      "return_since": 315.5,
       "inception_date": "2010-04-28",
       "fund_size": 28.82,
       "fund_size_date": "2026-09-30",
@@ -3493,6 +3545,11 @@
       "tracking_error": 1.1,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -3586,11 +3643,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -3600,14 +3652,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 5.7189,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.35,
-      "return_1m": 0.93,
-      "return_6m": -10.38,
-      "return_1y": 3.04,
-      "return_3y": 42.62,
-      "return_since": 471.89,
+      "nav": 5.8051,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.09,
+      "return_6m": -11.24,
+      "return_1y": 3.06,
+      "return_3y": 43.98,
+      "return_since": 480.51,
       "inception_date": "2014-11-12",
       "fund_size": 49.58,
       "fund_size_date": "2026-09-30",
@@ -3620,6 +3672,11 @@
       "tracking_error": 1.03,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -3713,11 +3770,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -3727,14 +3779,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 5.6607,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.35,
-      "return_1m": 0.91,
-      "return_6m": -10.5,
-      "return_1y": 2.74,
-      "return_3y": 41.38,
-      "return_since": 54.75,
+      "nav": 5.7459,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.06,
+      "return_6m": -11.36,
+      "return_1y": 2.75,
+      "return_3y": 42.68,
+      "return_since": 57.08,
       "inception_date": "2023-06-27",
       "fund_size": 11.15,
       "fund_size_date": "2026-09-30",
@@ -3747,6 +3799,11 @@
       "tracking_error": 1.03,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -3840,11 +3897,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -3854,14 +3906,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.8786,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.18,
-      "return_1m": 1.39,
-      "return_6m": -8.6,
-      "return_1y": 5.26,
-      "return_3y": 44.37,
-      "return_since": 87.86,
+      "nav": 1.905,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
+      "return_1m": 2.42,
+      "return_6m": -9.48,
+      "return_1y": 5.23,
+      "return_3y": 45.64,
+      "return_since": 90.5,
       "inception_date": "2023-04-10",
       "fund_size": 32.44,
       "fund_size_date": "2026-09-30",
@@ -3874,6 +3926,11 @@
       "tracking_error": 1.61,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -3967,11 +4024,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -3981,14 +4033,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.8617,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.17,
-      "return_1m": 1.37,
-      "return_6m": -8.69,
-      "return_1y": 5.06,
-      "return_3y": 43.25,
-      "return_since": 86.17,
+      "nav": 1.8878,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.4,
+      "return_1m": 2.4,
+      "return_6m": -9.57,
+      "return_1y": 5.03,
+      "return_3y": 44.5,
+      "return_since": 88.78,
       "inception_date": "2023-04-10",
       "fund_size": 31.7,
       "fund_size_date": "2026-09-30",
@@ -4001,6 +4053,11 @@
       "tracking_error": 1.61,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -4094,11 +4151,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -4108,14 +4160,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.8577,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.17,
-      "return_1m": 1.38,
-      "return_6m": -8.7,
-      "return_1y": 5.05,
+      "nav": 1.8838,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.4,
+      "return_1m": 2.41,
+      "return_6m": -9.58,
+      "return_1y": 5.02,
       "return_3y": null,
-      "return_since": 26.78,
+      "return_since": 28.56,
       "inception_date": "2024-10-31",
       "fund_size": 1.62,
       "fund_size_date": "2026-09-30",
@@ -4128,6 +4180,11 @@
       "tracking_error": 1.61,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -4221,11 +4278,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -4235,14 +4287,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.8784,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.17,
+      "nav": 1.9048,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.41,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": 1.2,
+      "return_since": 2.62,
       "inception_date": "2026-11-29",
       "fund_size": null,
       "fund_size_date": null,
@@ -4252,8 +4304,13 @@
       "sales_fee": 0.2,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": 1.61,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "限大额",
@@ -4332,14 +4389,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.3771,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.15,
-      "return_1m": 1.35,
-      "return_6m": -8.43,
-      "return_1y": 4.83,
+      "nav": 1.3993,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.61,
+      "return_1m": 2.6,
+      "return_6m": -9.19,
+      "return_1y": 5.01,
       "return_3y": null,
-      "return_since": 37.71,
+      "return_since": 39.93,
       "inception_date": "2024-03-21",
       "fund_size": 14.46,
       "fund_size_date": "2026-09-30",
@@ -4352,6 +4409,11 @@
       "tracking_error": 1.87,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -4445,11 +4507,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -4459,14 +4516,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 1.3666,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.15,
-      "return_1m": 1.34,
-      "return_6m": -8.55,
-      "return_1y": 4.58,
+      "nav": 1.3885,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.6,
+      "return_1m": 2.58,
+      "return_6m": -9.31,
+      "return_1y": 4.75,
       "return_3y": null,
-      "return_since": 36.66,
+      "return_since": 38.85,
       "inception_date": "2024-03-21",
       "fund_size": 5.52,
       "fund_size_date": "2026-09-30",
@@ -4479,6 +4536,11 @@
       "tracking_error": 1.87,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -4572,11 +4634,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -4586,14 +4643,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 7.4475,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.43,
-      "return_1m": 1.45,
-      "return_6m": -9.93,
-      "return_1y": 4.14,
+      "nav": 7.5597,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.56,
+      "return_6m": -10.82,
+      "return_1y": 4.15,
       "return_3y": null,
-      "return_since": 29.66,
+      "return_since": 31.62,
       "inception_date": "2024-08-13",
       "fund_size": 24.6,
       "fund_size_date": "2026-09-30",
@@ -4606,6 +4663,11 @@
       "tracking_error": 1.01,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -4699,11 +4761,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -4713,14 +4770,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 7.4776,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.42,
+      "nav": 7.5903,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": -0.41,
+      "return_since": 1.09,
       "inception_date": "2026-11-29",
       "fund_size": null,
       "fund_size_date": null,
@@ -4730,8 +4787,13 @@
       "sales_fee": 0.18,
       "fee_total": 0.86,
       "limit_amount": null,
-      "tracking_error": 1.01,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -4810,14 +4872,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 7.4782,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.43,
-      "return_1m": 1.46,
-      "return_6m": -9.85,
-      "return_1y": 4.32,
-      "return_3y": 47.55,
-      "return_since": 647.82,
+      "nav": 7.5908,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.58,
+      "return_6m": -10.74,
+      "return_1y": 4.33,
+      "return_3y": 48.95,
+      "return_since": 659.08,
       "inception_date": "2012-08-14",
       "fund_size": 122.81,
       "fund_size_date": "2026-09-30",
@@ -4830,6 +4892,11 @@
       "tracking_error": 1.01,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -4923,11 +4990,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -4937,14 +4999,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 7.3431,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.42,
-      "return_1m": 1.45,
-      "return_6m": -9.93,
-      "return_1y": 4.13,
-      "return_3y": 46.69,
-      "return_since": 233.52,
+      "nav": 7.4537,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.51,
+      "return_1m": 2.56,
+      "return_6m": -10.82,
+      "return_1y": 4.14,
+      "return_3y": 48.08,
+      "return_since": 238.54,
       "inception_date": "2018-10-24",
       "fund_size": 64.63,
       "fund_size_date": "2026-09-30",
@@ -4957,6 +5019,11 @@
       "tracking_error": 1.01,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -5050,11 +5117,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -5064,14 +5126,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.1147,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.38,
-      "return_1m": 1.53,
-      "return_6m": -8.49,
-      "return_1y": 9.75,
-      "return_3y": 56.01,
-      "return_since": 388.9,
+      "nav": 1.1319,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.54,
+      "return_1m": 2.67,
+      "return_6m": -9.32,
+      "return_1y": 9.81,
+      "return_3y": 57.67,
+      "return_since": 396.45,
       "inception_date": "2015-01-15",
       "fund_size": 122.81,
       "fund_size_date": "2026-09-30",
@@ -5084,6 +5146,11 @@
       "tracking_error": 0.31,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -5177,11 +5244,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -5191,14 +5253,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.0946,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.39,
-      "return_1m": 1.52,
-      "return_6m": -8.57,
-      "return_1y": 9.55,
-      "return_3y": 55.11,
-      "return_since": 245.08,
+      "nav": 1.1115,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.54,
+      "return_1m": 2.65,
+      "return_6m": -9.4,
+      "return_1y": 9.6,
+      "return_3y": 56.75,
+      "return_since": 250.41,
       "inception_date": "2018-10-24",
       "fund_size": 64.63,
       "fund_size_date": "2026-09-30",
@@ -5211,6 +5273,11 @@
       "tracking_error": 0.31,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -5304,11 +5371,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -5318,14 +5380,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 3.1945,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.1,
-      "return_1m": 1.37,
-      "return_6m": -8.12,
-      "return_1y": 4.85,
-      "return_3y": 51.9,
-      "return_since": 219.45,
+      "nav": 3.2392,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.4,
+      "return_1m": 2.39,
+      "return_6m": -9.0,
+      "return_1y": 4.89,
+      "return_3y": 53.31,
+      "return_since": 223.92,
       "inception_date": "2010-09-13",
       "fund_size": 43.74,
       "fund_size_date": "2026-09-30",
@@ -5338,6 +5400,11 @@
       "tracking_error": 2.29,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -5431,11 +5498,6 @@
           "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-19",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -5445,14 +5507,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 0.4762,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.06,
-      "return_1m": 1.45,
-      "return_6m": -6.74,
-      "return_1y": 10.31,
-      "return_3y": 60.61,
-      "return_since": 78.29,
+      "nav": 0.483,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.43,
+      "return_1m": 2.46,
+      "return_6m": -7.56,
+      "return_1y": 10.4,
+      "return_3y": 62.24,
+      "return_since": 80.83,
       "inception_date": "2021-09-22",
       "fund_size": 43.74,
       "fund_size_date": "2026-09-30",
@@ -5465,6 +5527,11 @@
       "tracking_error": 2.13,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -5558,11 +5625,6 @@
           "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-19",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -5572,14 +5634,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 3.0885,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.1,
-      "return_1m": 1.35,
-      "return_6m": -8.26,
-      "return_1y": 4.55,
-      "return_3y": 50.52,
-      "return_since": 78.58,
+      "nav": 3.1317,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.4,
+      "return_1m": 2.36,
+      "return_6m": -9.13,
+      "return_1y": 4.59,
+      "return_3y": 51.92,
+      "return_since": 81.08,
       "inception_date": "2021-09-22",
       "fund_size": 23.61,
       "fund_size_date": "2026-09-30",
@@ -5592,6 +5654,11 @@
       "tracking_error": 2.29,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -5685,11 +5752,6 @@
           "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-19",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -5699,14 +5761,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 0.4604,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.07,
-      "return_1m": 1.41,
-      "return_6m": -6.88,
-      "return_1y": 9.99,
-      "return_3y": 59.14,
-      "return_since": 72.37,
+      "nav": 0.467,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.43,
+      "return_1m": 2.46,
+      "return_6m": -7.69,
+      "return_1y": 10.09,
+      "return_3y": 60.81,
+      "return_since": 74.84,
       "inception_date": "2021-09-22",
       "fund_size": 23.61,
       "fund_size_date": "2026-09-30",
@@ -5719,6 +5781,11 @@
       "tracking_error": 2.11,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -5812,11 +5879,6 @@
           "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-19",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -5826,14 +5888,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 3.1031,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.1,
-      "return_1m": 1.34,
-      "return_6m": -8.26,
-      "return_1y": 4.55,
+      "nav": 3.1465,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.4,
+      "return_1m": 2.36,
+      "return_6m": -9.13,
+      "return_1y": 4.58,
       "return_3y": null,
-      "return_since": 15.48,
+      "return_since": 17.1,
       "inception_date": "2025-02-11",
       "fund_size": 1.15,
       "fund_size_date": "2026-09-30",
@@ -5846,6 +5908,11 @@
       "tracking_error": 2.29,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -5939,11 +6006,6 @@
           "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-19",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -5953,14 +6015,14 @@
       "index_key": "nasdaq100",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 3.1945,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.1,
+      "nav": 3.2392,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.4,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": 3.84,
+      "return_since": 5.3,
       "inception_date": "2026-11-29",
       "fund_size": null,
       "fund_size_date": null,
@@ -5970,8 +6032,13 @@
       "sales_fee": 0.2,
       "fee_total": 0.88,
       "limit_amount": 10.0,
-      "tracking_error": 2.29,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "限大额",
@@ -6010,14 +6077,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.4613,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.19,
-      "return_1m": 1.56,
-      "return_6m": -7.86,
+      "nav": 1.4821,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.42,
+      "return_1m": 2.62,
+      "return_6m": -8.72,
       "return_1y": 6.03,
-      "return_3y": 41.31,
-      "return_since": 46.13,
+      "return_3y": 42.59,
+      "return_since": 48.21,
       "inception_date": "2023-11-28",
       "fund_size": 23.23,
       "fund_size_date": "2026-09-30",
@@ -6030,6 +6097,11 @@
       "tracking_error": 2.01,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -6123,11 +6195,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -6137,14 +6204,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.4438,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.19,
-      "return_1m": 1.53,
-      "return_6m": -8.04,
+      "nav": 1.4643,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.42,
+      "return_1m": 2.59,
+      "return_6m": -8.9,
       "return_1y": 5.6,
-      "return_3y": 39.65,
-      "return_since": 44.38,
+      "return_3y": 40.91,
+      "return_since": 46.43,
       "inception_date": "2023-11-28",
       "fund_size": 14.46,
       "fund_size_date": "2026-09-30",
@@ -6157,6 +6224,11 @@
       "tracking_error": 2.01,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -6250,11 +6322,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -6262,16 +6329,16 @@
       "code": "019172",
       "name": "摩根纳斯达克100指数(QDII)人民币A",
       "index_key": "nasdaq100",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 1.6191,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.97,
-      "return_1m": 1.27,
-      "return_6m": -8.37,
-      "return_1y": 5.12,
-      "return_3y": 48.2,
-      "return_since": 61.91,
+      "nav": 1.6416,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.39,
+      "return_1m": 2.3,
+      "return_6m": -9.16,
+      "return_1y": 5.11,
+      "return_3y": 49.55,
+      "return_since": 64.16,
       "inception_date": "2023-09-24",
       "fund_size": 32.03,
       "fund_size_date": "2026-09-30",
@@ -6284,6 +6351,11 @@
       "tracking_error": 2.14,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -6377,11 +6449,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -6389,16 +6456,16 @@
       "code": "019173",
       "name": "摩根纳斯达克100指数(QDII)人民币C",
       "index_key": "nasdaq100",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 1.6028,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.97,
-      "return_1m": 1.24,
-      "return_6m": -8.51,
-      "return_1y": 4.81,
-      "return_3y": 46.8,
-      "return_since": 60.28,
+      "nav": 1.625,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.39,
+      "return_1m": 2.27,
+      "return_6m": -9.3,
+      "return_1y": 4.8,
+      "return_3y": 48.13,
+      "return_since": 62.5,
       "inception_date": "2023-09-24",
       "fund_size": 11.09,
       "fund_size_date": "2026-09-30",
@@ -6411,6 +6478,11 @@
       "tracking_error": 2.14,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -6504,11 +6576,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -6516,16 +6583,16 @@
       "code": "019174",
       "name": "摩根纳斯达克100指数(QDII)美元现汇A",
       "index_key": "nasdaq100",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 1.7246,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.92,
-      "return_1m": 1.33,
-      "return_6m": -7.0,
-      "return_1y": 10.58,
-      "return_3y": 56.1,
-      "return_since": 72.46,
+      "nav": 1.7493,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.43,
+      "return_1m": 2.39,
+      "return_6m": -7.72,
+      "return_1y": 10.63,
+      "return_3y": 57.69,
+      "return_since": 74.93,
       "inception_date": "2023-09-24",
       "fund_size": 0.16,
       "fund_size_date": "2026-09-30",
@@ -6538,6 +6605,11 @@
       "tracking_error": 1.9,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -6631,11 +6703,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -6643,16 +6710,16 @@
       "code": "019175",
       "name": "摩根纳斯达克100指数(QDII)美元现汇C",
       "index_key": "nasdaq100",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 1.7156,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.93,
-      "return_1m": 1.32,
-      "return_6m": -7.13,
-      "return_1y": 10.26,
-      "return_3y": 55.4,
-      "return_since": 71.56,
+      "nav": 1.7401,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.43,
+      "return_1m": 2.36,
+      "return_6m": -7.85,
+      "return_1y": 10.31,
+      "return_3y": 56.98,
+      "return_since": 74.01,
       "inception_date": "2023-09-24",
       "fund_size": 0.14,
       "fund_size_date": "2026-09-30",
@@ -6665,6 +6732,11 @@
       "tracking_error": 1.9,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -6756,11 +6828,6 @@
         },
         {
           "date": "2026-11-23",
-          "status": "限大额",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
         }
@@ -6772,14 +6839,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 4.1217,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.59,
-      "return_6m": -8.08,
-      "return_1y": 6.19,
-      "return_3y": 50.36,
-      "return_since": 312.13,
+      "nav": 4.1815,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.45,
+      "return_1m": 2.66,
+      "return_6m": -8.93,
+      "return_1y": 6.21,
+      "return_3y": 51.7,
+      "return_since": 318.11,
       "inception_date": "2017-06-22",
       "fund_size": 17.41,
       "fund_size_date": "2026-09-30",
@@ -6791,6 +6858,11 @@
       "limit_amount": 10.0,
       "tracking_error": 1.57,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -6883,11 +6955,6 @@
         },
         {
           "date": "2026-11-23",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -6899,14 +6966,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.6144,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.15,
-      "return_1m": 1.67,
-      "return_6m": -6.7,
-      "return_1y": 11.71,
-      "return_3y": 58.97,
-      "return_since": 319.1,
+      "nav": 0.6235,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.48,
+      "return_1m": 2.74,
+      "return_6m": -7.48,
+      "return_1y": 11.78,
+      "return_3y": 60.57,
+      "return_since": 325.31,
       "inception_date": "2017-06-22",
       "fund_size": 17.41,
       "fund_size_date": "2026-09-30",
@@ -6919,6 +6986,11 @@
       "tracking_error": 1.29,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7012,11 +7084,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7026,14 +7093,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 4.0456,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.2,
-      "return_1m": 1.57,
-      "return_6m": -8.22,
-      "return_1y": 5.86,
-      "return_3y": 49.0,
-      "return_since": 76.85,
+      "nav": 4.1042,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.45,
+      "return_1m": 2.64,
+      "return_6m": -9.07,
+      "return_1y": 5.88,
+      "return_3y": 50.34,
+      "return_since": 79.41,
       "inception_date": "2021-07-22",
       "fund_size": 1.65,
       "fund_size_date": "2026-09-30",
@@ -7046,6 +7113,11 @@
       "tracking_error": 1.57,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7139,11 +7211,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7153,14 +7220,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.603,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.15,
-      "return_1m": 1.63,
-      "return_6m": -6.84,
-      "return_1y": 11.36,
-      "return_3y": 57.52,
-      "return_since": 70.44,
+      "nav": 0.612,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.49,
+      "return_1m": 2.72,
+      "return_6m": -7.62,
+      "return_1y": 11.43,
+      "return_3y": 59.13,
+      "return_since": 72.98,
       "inception_date": "2021-07-22",
       "fund_size": 1.65,
       "fund_size_date": "2026-09-30",
@@ -7173,6 +7240,11 @@
       "tracking_error": 1.29,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7266,11 +7338,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7280,14 +7347,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.5016,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.23,
-      "return_1m": 1.6,
-      "return_6m": -9.75,
-      "return_1y": 3.6,
-      "return_3y": 39.01,
-      "return_since": 50.16,
+      "nav": 1.5239,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.49,
+      "return_1m": 2.71,
+      "return_6m": -10.53,
+      "return_1y": 3.66,
+      "return_3y": 40.37,
+      "return_since": 52.39,
       "inception_date": "2023-08-01",
       "fund_size": 20.35,
       "fund_size_date": "2026-09-30",
@@ -7300,6 +7367,11 @@
       "tracking_error": 1.76,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7393,11 +7465,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7407,14 +7474,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.4817,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.23,
-      "return_1m": 1.57,
-      "return_6m": -9.94,
-      "return_1y": 3.18,
-      "return_3y": 37.37,
-      "return_since": 48.17,
+      "nav": 1.5037,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.48,
+      "return_1m": 2.67,
+      "return_6m": -10.71,
+      "return_1y": 3.24,
+      "return_3y": 38.72,
+      "return_since": 50.37,
       "inception_date": "2023-08-01",
       "fund_size": 11.58,
       "fund_size_date": "2026-09-30",
@@ -7427,6 +7494,11 @@
       "tracking_error": 1.76,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7520,11 +7592,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7534,14 +7601,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.498,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.23,
-      "return_1m": 1.59,
-      "return_6m": -9.8,
-      "return_1y": 3.5,
+      "nav": 1.5203,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.49,
+      "return_1m": 2.7,
+      "return_6m": -10.58,
+      "return_1y": 3.56,
       "return_3y": null,
-      "return_since": 18.83,
+      "return_since": 20.6,
       "inception_date": "2024-07-03",
       "fund_size": 4.66,
       "fund_size_date": "2026-09-30",
@@ -7554,6 +7621,11 @@
       "tracking_error": 1.76,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7647,11 +7719,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7661,14 +7728,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.5016,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.23,
+      "nav": 1.5239,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.49,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": -0.29,
+      "return_since": 1.19,
       "inception_date": "2026-11-29",
       "fund_size": null,
       "fund_size_date": null,
@@ -7678,8 +7745,13 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.76,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -7758,14 +7830,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.6074,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.19,
-      "return_1m": 1.67,
-      "return_6m": -8.4,
-      "return_1y": 8.98,
-      "return_3y": 46.97,
-      "return_since": 60.74,
+      "nav": 1.632,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.53,
+      "return_1m": 2.8,
+      "return_6m": -9.1,
+      "return_1y": 9.11,
+      "return_3y": 48.58,
+      "return_since": 63.2,
       "inception_date": "2023-08-01",
       "fund_size": 0.27,
       "fund_size_date": "2026-09-30",
@@ -7778,6 +7850,11 @@
       "tracking_error": 1.46,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7871,11 +7948,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -7885,14 +7957,14 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.6173,
-      "nav_date": "2026-12-17",
-      "nav_chg": 4.19,
-      "return_1m": 1.67,
-      "return_6m": -7.84,
-      "return_1y": 9.65,
-      "return_3y": 61.73,
-      "return_since": 61.73,
+      "nav": 1.642,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.53,
+      "return_1m": 2.8,
+      "return_6m": -8.54,
+      "return_1y": 9.78,
+      "return_3y": 64.2,
+      "return_since": 64.2,
       "inception_date": "2023-08-01",
       "fund_size": 0.0,
       "fund_size_date": "2026-09-30",
@@ -7905,6 +7977,11 @@
       "tracking_error": 1.54,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -7998,11 +8075,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8012,14 +8084,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.6058,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.09,
-      "return_1m": -1.05,
-      "return_6m": -3.12,
-      "return_1y": 3.11,
-      "return_3y": 38.12,
-      "return_since": 60.58,
+      "nav": 1.6258,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.25,
+      "return_1m": 0.4,
+      "return_6m": -3.01,
+      "return_1y": 3.66,
+      "return_3y": 38.8,
+      "return_since": 62.58,
       "inception_date": "2023-05-09",
       "fund_size": 3.27,
       "fund_size_date": "2026-09-30",
@@ -8032,6 +8104,11 @@
       "tracking_error": 2.24,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -8125,11 +8202,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8139,14 +8211,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2392,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.06,
-      "return_1m": -1.73,
-      "return_6m": -2.49,
-      "return_1y": 8.19,
-      "return_3y": 46.75,
-      "return_since": 64.29,
+      "nav": 0.2425,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.38,
+      "return_1m": -0.16,
+      "return_6m": -2.18,
+      "return_1y": 8.89,
+      "return_3y": 47.96,
+      "return_since": 66.55,
       "inception_date": "2023-05-21",
       "fund_size": 3.27,
       "fund_size_date": "2026-09-30",
@@ -8159,6 +8231,11 @@
       "tracking_error": 0.8,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -8252,11 +8329,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8266,14 +8338,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.5886,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.1,
-      "return_1m": -1.06,
-      "return_6m": -3.26,
-      "return_1y": 2.8,
-      "return_3y": 36.89,
-      "return_since": 58.86,
+      "nav": 1.6083,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.24,
+      "return_1m": 0.37,
+      "return_6m": -3.16,
+      "return_1y": 3.35,
+      "return_3y": 37.56,
+      "return_since": 60.83,
       "inception_date": "2023-05-09",
       "fund_size": 1.65,
       "fund_size_date": "2026-09-30",
@@ -8286,6 +8358,11 @@
       "tracking_error": 2.24,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -8379,11 +8456,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8393,14 +8465,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 5.2196,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.09,
-      "return_1m": -1.83,
-      "return_6m": -3.99,
-      "return_1y": 2.18,
-      "return_3y": 40.23,
-      "return_since": 421.96,
+      "nav": 5.2895,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.34,
+      "return_1m": -0.29,
+      "return_6m": -3.77,
+      "return_1y": 2.76,
+      "return_3y": 41.23,
+      "return_since": 428.95,
       "inception_date": "2012-06-13",
       "fund_size": 63.48,
       "fund_size_date": "2026-09-30",
@@ -8413,6 +8485,11 @@
       "tracking_error": 1.28,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -8506,11 +8583,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8520,14 +8592,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 5.0486,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.09,
-      "return_1m": -1.86,
-      "return_6m": -4.16,
-      "return_1y": 1.82,
-      "return_3y": 38.77,
-      "return_since": 150.25,
+      "nav": 5.1162,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.34,
+      "return_1m": -0.32,
+      "return_6m": -3.94,
+      "return_1y": 2.4,
+      "return_3y": 39.76,
+      "return_since": 153.6,
       "inception_date": "2018-06-07",
       "fund_size": 12.43,
       "fund_size_date": "2026-09-30",
@@ -8540,6 +8612,11 @@
       "tracking_error": 1.28,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -8633,11 +8710,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8647,14 +8719,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 5.2178,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.09,
-      "return_1m": -1.83,
-      "return_6m": -3.99,
-      "return_1y": 2.17,
-      "return_3y": 40.19,
-      "return_since": 47.93,
+      "nav": 5.2877,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.34,
+      "return_1m": -0.29,
+      "return_6m": -3.77,
+      "return_1y": 2.75,
+      "return_3y": 41.18,
+      "return_since": 49.92,
       "inception_date": "2023-07-05",
       "fund_size": 24.43,
       "fund_size_date": "2026-09-30",
@@ -8667,6 +8739,11 @@
       "tracking_error": 1.28,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -8760,11 +8837,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8774,14 +8846,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 5.2196,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.09,
+      "nav": 5.2896,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.34,
       "return_1m": null,
       "return_6m": null,
       "return_1y": null,
       "return_3y": null,
-      "return_since": 3.09,
+      "return_since": 4.48,
       "inception_date": "2026-12-06",
       "fund_size": null,
       "fund_size_date": null,
@@ -8791,8 +8863,13 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": 1.28,
+      "tracking_error": null,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "暂停",
@@ -8816,14 +8893,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.778,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.05,
-      "return_1m": -1.77,
-      "return_6m": -2.56,
-      "return_1y": 7.49,
-      "return_3y": 48.28,
-      "return_since": 53.33,
+      "nav": 0.7888,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.39,
+      "return_1m": -0.2,
+      "return_6m": -2.23,
+      "return_1y": 8.16,
+      "return_3y": 49.48,
+      "return_since": 55.46,
       "inception_date": "2021-09-06",
       "fund_size": 63.48,
       "fund_size_date": "2026-09-30",
@@ -8836,6 +8913,11 @@
       "tracking_error": 0.79,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -8929,11 +9011,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8943,14 +9020,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.7525,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.04,
-      "return_1m": -1.8,
-      "return_6m": -2.73,
-      "return_1y": 7.1,
-      "return_3y": 46.71,
-      "return_since": 50.41,
+      "nav": 0.7629,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.38,
+      "return_1m": -0.24,
+      "return_6m": -2.41,
+      "return_1y": 7.78,
+      "return_3y": 47.93,
+      "return_since": 52.49,
       "inception_date": "2021-09-06",
       "fund_size": 12.43,
       "fund_size_date": "2026-09-30",
@@ -8963,6 +9040,11 @@
       "tracking_error": 0.79,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -9056,11 +9138,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -9070,14 +9147,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.6129,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.16,
-      "return_1m": -1.69,
-      "return_6m": -3.7,
-      "return_1y": 3.58,
-      "return_3y": 37.14,
-      "return_since": 61.29,
+      "nav": 1.6345,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.34,
+      "return_1m": -0.15,
+      "return_6m": -3.48,
+      "return_1y": 4.16,
+      "return_3y": 38.15,
+      "return_since": 63.45,
       "inception_date": "2022-11-01",
       "fund_size": 1.27,
       "fund_size_date": "2026-09-30",
@@ -9090,6 +9167,11 @@
       "tracking_error": 1.27,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -9183,11 +9265,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -9197,14 +9274,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.5933,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.15,
-      "return_1m": -1.71,
-      "return_6m": -3.84,
-      "return_1y": 3.27,
-      "return_3y": 35.91,
-      "return_since": 59.33,
+      "nav": 1.6146,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.34,
+      "return_1m": -0.18,
+      "return_6m": -3.63,
+      "return_1y": 3.85,
+      "return_3y": 36.92,
+      "return_since": 61.46,
       "inception_date": "2022-11-01",
       "fund_size": 0.58,
       "fund_size_date": "2026-09-30",
@@ -9217,6 +9294,11 @@
       "tracking_error": 1.27,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -9310,11 +9392,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -9324,14 +9401,14 @@
       "index_key": "sp500",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 2.7497,
-      "nav_date": "2026-12-17",
-      "nav_chg": 1.57,
-      "return_1m": -1.49,
-      "return_6m": 0.9,
-      "return_1y": 5.9,
-      "return_3y": 16.17,
-      "return_since": 174.97,
+      "nav": 2.7774,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.01,
+      "return_1m": -0.39,
+      "return_6m": 1.36,
+      "return_1y": 6.77,
+      "return_3y": 16.36,
+      "return_since": 177.74,
       "inception_date": "2011-03-22",
       "fund_size": 8.83,
       "fund_size_date": "2026-09-30",
@@ -9344,6 +9421,11 @@
       "tracking_error": 1.5,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -9437,11 +9519,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -9451,14 +9528,14 @@
       "index_key": "sp500",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 0.4099,
-      "nav_date": "2026-12-17",
-      "nav_chg": 1.54,
-      "return_1m": -1.42,
-      "return_6m": 2.42,
-      "return_1y": 11.41,
-      "return_3y": 22.72,
-      "return_since": 17.11,
+      "nav": 0.4142,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.05,
+      "return_1m": -0.29,
+      "return_6m": 2.98,
+      "return_1y": 12.4,
+      "return_3y": 23.27,
+      "return_since": 18.34,
       "inception_date": "2021-09-06",
       "fund_size": 8.83,
       "fund_size_date": "2026-09-30",
@@ -9471,6 +9548,11 @@
       "tracking_error": 1.21,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -9564,11 +9646,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -9578,14 +9655,14 @@
       "index_key": "sp500",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 2.7316,
-      "nav_date": "2026-12-17",
-      "nav_chg": 1.57,
-      "return_1m": -1.52,
-      "return_6m": 0.74,
-      "return_1y": 5.57,
-      "return_3y": 15.26,
-      "return_since": 18.56,
+      "nav": 2.7591,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.01,
+      "return_1m": -0.42,
+      "return_6m": 1.2,
+      "return_1y": 6.44,
+      "return_3y": 15.44,
+      "return_since": 19.75,
       "inception_date": "2023-08-29",
       "fund_size": 2.81,
       "fund_size_date": "2026-09-30",
@@ -9598,6 +9675,11 @@
       "tracking_error": 1.5,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -9691,11 +9773,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -9705,14 +9782,14 @@
       "index_key": "sp500",
       "status": "限大额",
       "redeem": "开放",
-      "nav": 0.4072,
-      "nav_date": "2026-12-17",
-      "nav_chg": 1.55,
-      "return_1m": -1.45,
-      "return_6m": 2.26,
-      "return_1y": 11.06,
-      "return_3y": 21.92,
-      "return_since": 26.85,
+      "nav": 0.4114,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.03,
+      "return_1m": -0.34,
+      "return_6m": 2.8,
+      "return_1y": 12.03,
+      "return_3y": 22.08,
+      "return_since": 28.16,
       "inception_date": "2023-08-29",
       "fund_size": 2.81,
       "fund_size_date": "2026-09-30",
@@ -9725,6 +9802,11 @@
       "tracking_error": 1.22,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "限大额",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -9818,11 +9900,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -9830,16 +9907,16 @@
       "code": "017641",
       "name": "摩根标普500指数(QDII)人民币A",
       "index_key": "sp500",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 1.5934,
-      "nav_date": "2026-12-17",
-      "nav_chg": 2.87,
-      "return_1m": -1.76,
-      "return_6m": -3.79,
-      "return_1y": 2.85,
-      "return_3y": 39.16,
-      "return_since": 59.34,
+      "nav": 1.6132,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.24,
+      "return_1m": -0.33,
+      "return_6m": -3.66,
+      "return_1y": 3.34,
+      "return_3y": 40.05,
+      "return_since": 61.32,
       "inception_date": "2023-04-05",
       "fund_size": 59.31,
       "fund_size_date": "2026-09-30",
@@ -9852,6 +9929,11 @@
       "tracking_error": 1.6,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -9945,11 +10027,6 @@
           "date": "2026-11-23",
           "status": "限大额",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "限大额",
-          "redeem": "开放"
         }
       ]
     },
@@ -9957,16 +10034,16 @@
       "code": "019305",
       "name": "摩根标普500指数(QDII)人民币C",
       "index_key": "sp500",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 1.577,
-      "nav_date": "2026-12-17",
-      "nav_chg": 2.88,
-      "return_1m": -1.79,
-      "return_6m": -3.93,
-      "return_1y": 2.55,
-      "return_3y": 37.85,
-      "return_since": 42.1,
+      "nav": 1.5966,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.24,
+      "return_1m": -0.36,
+      "return_6m": -3.8,
+      "return_1y": 3.04,
+      "return_3y": 38.74,
+      "return_since": 43.86,
       "inception_date": "2023-08-31",
       "fund_size": 19.88,
       "fund_size_date": "2026-09-30",
@@ -9979,6 +10056,11 @@
       "tracking_error": 1.6,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "限大额",
           "redeem": "开放"
@@ -10070,11 +10152,6 @@
         },
         {
           "date": "2026-11-23",
-          "status": "限大额",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
         }
@@ -10084,16 +10161,16 @@
       "code": "017643",
       "name": "摩根标普500指数(QDII)美汇",
       "index_key": "sp500",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2375,
-      "nav_date": "2026-12-17",
-      "nav_chg": 2.81,
-      "return_1m": -1.7,
-      "return_6m": -2.34,
-      "return_1y": 8.2,
-      "return_3y": 47.15,
-      "return_since": 63.23,
+      "nav": 0.2406,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.31,
+      "return_1m": -0.25,
+      "return_6m": -2.12,
+      "return_1y": 8.77,
+      "return_3y": 48.24,
+      "return_since": 65.36,
       "inception_date": "2023-04-05",
       "fund_size": 59.31,
       "fund_size_date": "2026-09-30",
@@ -10105,6 +10182,11 @@
       "limit_amount": null,
       "tracking_error": 1.31,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "限大额",
@@ -10197,11 +10279,6 @@
         },
         {
           "date": "2026-11-23",
-          "status": "限大额",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
         }
@@ -10211,16 +10288,16 @@
       "code": "017642",
       "name": "摩根标普500指数(QDII)美钞",
       "index_key": "sp500",
-      "status": "限大额",
+      "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2375,
-      "nav_date": "2026-12-17",
-      "nav_chg": 2.81,
-      "return_1m": -1.7,
-      "return_6m": -2.34,
-      "return_1y": 8.2,
-      "return_3y": 47.15,
-      "return_since": 63.23,
+      "nav": 0.2406,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.31,
+      "return_1m": -0.25,
+      "return_6m": -2.12,
+      "return_1y": 8.77,
+      "return_3y": 48.24,
+      "return_since": 65.36,
       "inception_date": "2023-04-05",
       "fund_size": 59.31,
       "fund_size_date": "2026-09-30",
@@ -10232,6 +10309,11 @@
       "limit_amount": null,
       "tracking_error": 1.31,
       "history": [
+        {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-17",
           "status": "限大额",
@@ -10324,11 +10406,6 @@
         },
         {
           "date": "2026-11-23",
-          "status": "限大额",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
           "status": "限大额",
           "redeem": "开放"
         }
@@ -10340,14 +10417,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 2.9369,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.07,
-      "return_1m": -1.88,
-      "return_6m": -4.22,
-      "return_1y": 2.02,
-      "return_3y": 40.09,
-      "return_since": 193.69,
+      "nav": 2.9766,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.35,
+      "return_1m": -0.32,
+      "return_6m": -3.95,
+      "return_1y": 2.62,
+      "return_3y": 41.09,
+      "return_since": 197.66,
       "inception_date": "2016-12-01",
       "fund_size": 15.26,
       "fund_size_date": "2026-09-30",
@@ -10360,6 +10437,11 @@
       "tracking_error": 1.24,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -10453,11 +10535,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -10467,14 +10544,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 2.8828,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.06,
-      "return_1m": -1.91,
-      "return_6m": -4.38,
-      "return_1y": 1.66,
-      "return_3y": 38.71,
-      "return_since": 68.43,
+      "nav": 2.9217,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.35,
+      "return_1m": -0.35,
+      "return_6m": -4.12,
+      "return_1y": 2.26,
+      "return_3y": 39.69,
+      "return_since": 70.7,
       "inception_date": "2021-07-18",
       "fund_size": 1.15,
       "fund_size_date": "2026-09-30",
@@ -10487,6 +10564,11 @@
       "tracking_error": 1.25,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -10580,11 +10662,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -10594,14 +10671,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.4378,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.04,
-      "return_1m": -1.82,
-      "return_6m": -2.78,
-      "return_1y": 7.33,
-      "return_3y": 48.11,
-      "return_since": 201.1,
+      "nav": 0.4439,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.39,
+      "return_1m": -0.22,
+      "return_6m": -2.42,
+      "return_1y": 8.03,
+      "return_3y": 49.36,
+      "return_since": 205.3,
       "inception_date": "2016-12-01",
       "fund_size": 15.26,
       "fund_size_date": "2026-09-30",
@@ -10614,6 +10691,11 @@
       "tracking_error": 0.89,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -10707,11 +10789,6 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -10721,14 +10798,14 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.4297,
-      "nav_date": "2026-12-17",
-      "nav_chg": 3.02,
-      "return_1m": -1.85,
-      "return_6m": -2.94,
-      "return_1y": 6.94,
-      "return_3y": 46.66,
-      "return_since": 62.46,
+      "nav": 0.4357,
+      "nav_date": "2026-12-18",
+      "nav_chg": 1.4,
+      "return_1m": -0.25,
+      "return_6m": -2.57,
+      "return_1y": 7.63,
+      "return_3y": 47.85,
+      "return_since": 64.73,
       "inception_date": "2021-07-18",
       "fund_size": 1.15,
       "fund_size_date": "2026-09-30",
@@ -10741,6 +10818,11 @@
       "tracking_error": 0.89,
       "history": [
         {
+          "date": "2026-12-18",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-17",
           "status": "暂停",
           "redeem": "开放"
@@ -10834,16 +10916,75 @@
           "date": "2026-11-23",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-11-20",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     }
   ],
   "recent_changes": [
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "019305",
+      "name": "摩根标普500指数(QDII)人民币C"
+    },
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "019175",
+      "name": "摩根纳斯达克100指数(QDII)美元现汇C"
+    },
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "019174",
+      "name": "摩根纳斯达克100指数(QDII)美元现汇A"
+    },
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "019173",
+      "name": "摩根纳斯达克100指数(QDII)人民币C"
+    },
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "019172",
+      "name": "摩根纳斯达克100指数(QDII)人民币A"
+    },
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "017643",
+      "name": "摩根标普500指数(QDII)美汇"
+    },
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "017642",
+      "name": "摩根标普500指数(QDII)美钞"
+    },
+    {
+      "date": "2026-12-18",
+      "field": "status",
+      "old_val": "限大额",
+      "new_val": "暂停",
+      "code": "017641",
+      "name": "摩根标普500指数(QDII)人民币A"
+    },
     {
       "date": "2026-12-16",
       "field": "status",
@@ -11419,70 +11560,6 @@
       "new_val": "开放",
       "code": "015300",
       "name": "华夏纳斯达克100ETF发起式联接(QDII)C"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "redeem",
-      "old_val": "暂停",
-      "new_val": "开放",
-      "code": "015299",
-      "name": "华夏纳斯达克100ETF发起式联接(QDII)A"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "redeem",
-      "old_val": "暂停",
-      "new_val": "开放",
-      "code": "014978",
-      "name": "华安纳斯达克100ETF联接(QDII)C"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "redeem",
-      "old_val": "暂停",
-      "new_val": "开放",
-      "code": "013499",
-      "name": "博时标普500ETF联接美元汇(QDII)C"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "redeem",
-      "old_val": "暂停",
-      "new_val": "开放",
-      "code": "013425",
-      "name": "博时标普500ETF联接美元汇(QDII)A"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "status",
-      "old_val": "暂停",
-      "new_val": "限大额",
-      "code": "013404",
-      "name": "大成标普500等权重指数(QDII)A美元"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "redeem",
-      "old_val": "暂停",
-      "new_val": "开放",
-      "code": "012871",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(美元现汇)"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "redeem",
-      "old_val": "暂停",
-      "new_val": "开放",
-      "code": "012870",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(人民币)"
-    },
-    {
-      "date": "2026-11-27",
-      "field": "redeem",
-      "old_val": "暂停",
-      "new_val": "开放",
-      "code": "012861",
-      "name": "易方达标普500指数美元汇C"
     }
   ],
   "refresh_ms": 21600000,
@@ -11490,9 +11567,9 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-21 06:16:34",
+    "last_checked": "2026-12-21 16:10:28",
     "last_sent": null,
     "last_error": null,
-    "last_change_count": 0
+    "last_change_count": 8
   }
 }
