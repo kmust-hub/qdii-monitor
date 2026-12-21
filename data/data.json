@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 21:59:04",
-  "updated_at": "2026-12-20 21:59:04",
+  "generated_at": "2026-12-21 06:16:34",
+  "updated_at": "2026-12-21 06:16:34",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 89,
   "funds": [
@@ -281,7 +281,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -1648,7 +1648,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.7,
       "history": [
         {
           "date": "2026-12-17",
@@ -2111,7 +2111,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.52,
       "history": [
         {
           "date": "2026-12-17",
@@ -2813,7 +2813,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.62,
       "history": [
         {
           "date": "2026-12-17",
@@ -4252,7 +4252,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.61,
       "history": [
         {
           "date": "2026-12-17",
@@ -4730,7 +4730,7 @@
       "sales_fee": 0.18,
       "fee_total": 0.86,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.01,
       "history": [
         {
           "date": "2026-12-17",
@@ -5970,7 +5970,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.88,
       "limit_amount": 10.0,
-      "tracking_error": null,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-17",
@@ -7678,7 +7678,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.76,
       "history": [
         {
           "date": "2026-12-17",
@@ -8791,7 +8791,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.28,
       "history": [
         {
           "date": "2026-12-17",
@@ -11490,7 +11490,7 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-20 21:59:04",
+    "last_checked": "2026-12-21 06:16:34",
     "last_sent": null,
     "last_error": null,
     "last_change_count": 0
