@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22 14:41:49",
-  "updated_at": "2026-12-22 14:41:49",
+  "generated_at": "2026-12-22 23:35:29",
+  "updated_at": "2026-12-22 23:35:29",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 90,
   "funds": [
@@ -154,7 +154,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.85,
       "limit_amount": 5.0,
-      "tracking_error": 2.28,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-21",
@@ -281,7 +281,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-21",
@@ -769,7 +769,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.3,
       "limit_amount": 5.0,
-      "tracking_error": 0.98,
+      "tracking_error": 0.99,
       "history": [
         {
           "date": "2026-12-21",
@@ -896,7 +896,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.0,
       "limit_amount": null,
-      "tracking_error": 0.3,
+      "tracking_error": 0.32,
       "history": [
         {
           "date": "2026-12-21",
@@ -1023,7 +1023,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.0,
       "limit_amount": null,
-      "tracking_error": 0.3,
+      "tracking_error": 0.32,
       "history": [
         {
           "date": "2026-12-21",
@@ -1150,7 +1150,7 @@
       "sales_fee": 0.2,
       "fee_total": 1.0,
       "limit_amount": 5.0,
-      "tracking_error": 0.98,
+      "tracking_error": 0.99,
       "history": [
         {
           "date": "2026-12-21",
@@ -1277,7 +1277,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 0.99,
       "history": [
         {
           "date": "2026-12-21",
@@ -1700,7 +1700,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.7,
       "history": [
         {
           "date": "2026-12-21",
@@ -2173,7 +2173,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.52,
       "history": [
         {
           "date": "2026-12-21",
@@ -2885,7 +2885,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.62,
       "history": [
         {
           "date": "2026-12-21",
@@ -3699,7 +3699,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.5,
       "limit_amount": 5.0,
-      "tracking_error": 1.03,
+      "tracking_error": 1.04,
       "history": [
         {
           "date": "2026-12-21",
@@ -3826,7 +3826,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": 5.0,
-      "tracking_error": 1.03,
+      "tracking_error": 1.05,
       "history": [
         {
           "date": "2026-12-21",
@@ -3953,7 +3953,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": 100.0,
-      "tracking_error": 1.61,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-21",
@@ -4080,7 +4080,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.8,
       "limit_amount": 100.0,
-      "tracking_error": 1.61,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-21",
@@ -4207,7 +4207,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.8,
       "limit_amount": null,
-      "tracking_error": 1.61,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-21",
@@ -4334,7 +4334,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-21",
@@ -4554,11 +4554,11 @@
       "nav": 1.3925,
       "nav_date": "2026-12-21",
       "nav_chg": 0.29,
-      "return_1m": 2.58,
-      "return_6m": -9.31,
-      "return_1y": 4.75,
+      "return_1m": 10.87,
+      "return_6m": -9.05,
+      "return_1y": 3.86,
       "return_3y": null,
-      "return_since": 38.85,
+      "return_since": 39.25,
       "inception_date": "2024-03-21",
       "fund_size": 5.52,
       "fund_size_date": "2026-09-30",
@@ -4822,7 +4822,7 @@
       "sales_fee": 0.18,
       "fee_total": 0.86,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.01,
       "history": [
         {
           "date": "2026-12-21",
@@ -5437,7 +5437,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.5,
       "limit_amount": 10.0,
-      "tracking_error": 2.28,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-21",
@@ -5691,7 +5691,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": 10.0,
-      "tracking_error": 2.28,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-21",
@@ -5945,7 +5945,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": 10.0,
-      "tracking_error": 2.28,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-21",
@@ -6072,7 +6072,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.88,
       "limit_amount": 10.0,
-      "tracking_error": null,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-21",
@@ -6139,7 +6139,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": 10.0,
-      "tracking_error": 2.01,
+      "tracking_error": 2.03,
       "history": [
         {
           "date": "2026-12-21",
@@ -6266,7 +6266,7 @@
       "sales_fee": 0.4,
       "fee_total": 1.05,
       "limit_amount": 10.0,
-      "tracking_error": 2.01,
+      "tracking_error": 2.03,
       "history": [
         {
           "date": "2026-12-21",
@@ -7790,7 +7790,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.76,
       "history": [
         {
           "date": "2026-12-21",
@@ -8913,7 +8913,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.28,
       "history": [
         {
           "date": "2026-12-21",
@@ -10108,7 +10108,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.95,
       "limit_amount": 10.0,
-      "tracking_error": 1.61,
+      "tracking_error": 1.62,
       "history": [
         {
           "date": "2026-12-21",
@@ -10221,11 +10221,11 @@
       "nav": 0.2419,
       "nav_date": "2026-12-21",
       "nav_chg": 0.54,
-      "return_1m": -0.25,
-      "return_6m": -2.12,
-      "return_1y": 8.77,
-      "return_3y": 48.24,
-      "return_since": 65.36,
+      "return_1m": 5.73,
+      "return_6m": -1.59,
+      "return_1y": 8.48,
+      "return_3y": 49.51,
+      "return_since": 66.25,
       "inception_date": "2023-04-05",
       "fund_size": 59.31,
       "fund_size_date": "2026-09-30",
@@ -10235,7 +10235,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.85,
       "limit_amount": null,
-      "tracking_error": 1.32,
+      "tracking_error": 1.33,
       "history": [
         {
           "date": "2026-12-21",
@@ -10348,11 +10348,11 @@
       "nav": 0.2419,
       "nav_date": "2026-12-21",
       "nav_chg": 0.54,
-      "return_1m": -0.25,
-      "return_6m": -2.12,
-      "return_1y": 8.77,
-      "return_3y": 48.24,
-      "return_since": 65.36,
+      "return_1m": 5.73,
+      "return_6m": -1.59,
+      "return_1y": 8.48,
+      "return_3y": 49.51,
+      "return_since": 66.25,
       "inception_date": "2023-04-05",
       "fund_size": 59.31,
       "fund_size_date": "2026-09-30",
@@ -10362,7 +10362,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.85,
       "limit_amount": null,
-      "tracking_error": 1.32,
+      "tracking_error": 1.33,
       "history": [
         {
           "date": "2026-12-21",
@@ -10743,7 +10743,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.5,
       "limit_amount": null,
-      "tracking_error": 0.89,
+      "tracking_error": 0.9,
       "history": [
         {
           "date": "2026-12-21",
@@ -11622,9 +11622,9 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-22 14:41:49",
+    "last_checked": "2026-12-22 23:35:29",
     "last_sent": null,
     "last_error": null,
-    "last_change_count": 1
+    "last_change_count": 0
   }
 }
