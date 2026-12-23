@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 14:26:08",
-  "updated_at": "2026-12-23 14:26:08",
+  "generated_at": "2026-12-23 23:38:35",
+  "updated_at": "2026-12-23 23:38:35",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 90,
   "funds": [
@@ -13,11 +13,11 @@
       "nav": 1.568,
       "nav_date": "2026-12-22",
       "nav_chg": -1.28,
-      "return_1m": 10.8,
-      "return_6m": -8.34,
-      "return_1y": 4.99,
-      "return_3y": 43.41,
-      "return_since": 58.83,
+      "return_1m": 9.38,
+      "return_6m": -9.34,
+      "return_1y": 3.2,
+      "return_3y": 41.58,
+      "return_since": 56.8,
       "inception_date": "2023-09-26",
       "fund_size": 14.86,
       "fund_size_date": "2026-09-30",
@@ -140,11 +140,11 @@
       "nav": 1.5568,
       "nav_date": "2026-12-22",
       "nav_chg": -1.29,
-      "return_1m": 10.78,
-      "return_6m": -8.43,
-      "return_1y": 4.79,
-      "return_3y": 42.48,
-      "return_since": 57.71,
+      "return_1m": 9.36,
+      "return_6m": -9.44,
+      "return_1y": 2.99,
+      "return_3y": 40.65,
+      "return_since": 55.68,
       "inception_date": "2023-09-26",
       "fund_size": 6.97,
       "fund_size_date": "2026-09-30",
@@ -281,7 +281,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-22",
@@ -520,7 +520,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.0,
       "limit_amount": null,
-      "tracking_error": 1.34,
+      "tracking_error": 1.33,
       "history": [
         {
           "date": "2026-12-22",
@@ -1282,7 +1282,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 0.99,
       "history": [
         {
           "date": "2026-12-22",
@@ -1315,11 +1315,11 @@
       "nav": 1.533,
       "nav_date": "2026-12-22",
       "nav_chg": -1.29,
-      "return_1m": 10.81,
-      "return_6m": -8.94,
-      "return_1y": 4.53,
-      "return_3y": 39.45,
-      "return_since": 55.3,
+      "return_1m": 9.38,
+      "return_6m": -9.95,
+      "return_1y": 2.71,
+      "return_3y": 37.65,
+      "return_since": 53.3,
       "inception_date": "2023-10-18",
       "fund_size": 8.12,
       "fund_size_date": "2026-09-30",
@@ -1456,7 +1456,7 @@
       "sales_fee": 0.25,
       "fee_total": 0.9,
       "limit_amount": 5.0,
-      "tracking_error": 1.7,
+      "tracking_error": 1.69,
       "history": [
         {
           "date": "2026-12-22",
@@ -1710,7 +1710,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.7,
       "history": [
         {
           "date": "2026-12-22",
@@ -2188,7 +2188,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.52,
       "history": [
         {
           "date": "2026-12-22",
@@ -2778,7 +2778,7 @@
       "sales_fee": 0.15,
       "fee_total": 0.8,
       "limit_amount": null,
-      "tracking_error": 1.63,
+      "tracking_error": 1.62,
       "history": [
         {
           "date": "2026-12-22",
@@ -2905,7 +2905,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.62,
       "history": [
         {
           "date": "2026-12-22",
@@ -3089,7 +3089,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.1,
       "limit_amount": null,
-      "tracking_error": 1.36,
+      "tracking_error": 1.37,
       "history": [
         {
           "date": "2026-12-22",
@@ -3597,7 +3597,7 @@
       "sales_fee": null,
       "fee_total": 2.5,
       "limit_amount": 10.0,
-      "tracking_error": 1.1,
+      "tracking_error": 1.11,
       "history": [
         {
           "date": "2026-12-22",
@@ -3710,11 +3710,11 @@
       "nav": 5.7501,
       "nav_date": "2026-12-22",
       "nav_chg": -1.33,
-      "return_1m": 10.91,
-      "return_6m": -10.89,
-      "return_1y": 2.19,
-      "return_3y": 44.85,
-      "return_since": 482.75,
+      "return_1m": 9.43,
+      "return_6m": -11.94,
+      "return_1y": 0.34,
+      "return_3y": 42.93,
+      "return_since": 475.01,
       "inception_date": "2014-11-12",
       "fund_size": 49.58,
       "fund_size_date": "2026-09-30",
@@ -3851,7 +3851,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": 5.0,
-      "tracking_error": 1.05,
+      "tracking_error": 1.04,
       "history": [
         {
           "date": "2026-12-22",
@@ -4359,7 +4359,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-22",
@@ -4457,11 +4457,11 @@
       "nav": 1.3854,
       "nav_date": "2026-12-22",
       "nav_chg": -1.28,
-      "return_1m": 10.89,
-      "return_6m": -8.93,
-      "return_1y": 4.12,
+      "return_1m": 9.47,
+      "return_6m": -9.96,
+      "return_1y": 2.32,
       "return_3y": null,
-      "return_since": 40.33,
+      "return_since": 38.54,
       "inception_date": "2024-03-21",
       "fund_size": 14.46,
       "fund_size_date": "2026-09-30",
@@ -4584,11 +4584,11 @@
       "nav": 1.3747,
       "nav_date": "2026-12-22",
       "nav_chg": -1.28,
-      "return_1m": 10.87,
-      "return_6m": -9.05,
-      "return_1y": 3.86,
+      "return_1m": 9.45,
+      "return_6m": -10.07,
+      "return_1y": 2.07,
       "return_3y": null,
-      "return_since": 39.25,
+      "return_since": 37.47,
       "inception_date": "2024-03-21",
       "fund_size": 5.52,
       "fund_size_date": "2026-09-30",
@@ -4852,7 +4852,7 @@
       "sales_fee": 0.18,
       "fee_total": 0.86,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.01,
       "history": [
         {
           "date": "2026-12-22",
@@ -5204,11 +5204,11 @@
       "nav": 1.1196,
       "nav_date": "2026-12-22",
       "nav_chg": -1.33,
-      "return_1m": 11.4,
-      "return_6m": -9.09,
-      "return_1y": 8.68,
-      "return_3y": 58.39,
-      "return_since": 397.68,
+      "return_1m": 9.92,
+      "return_6m": -10.13,
+      "return_1y": 6.73,
+      "return_3y": 56.28,
+      "return_since": 391.05,
       "inception_date": "2015-01-15",
       "fund_size": 122.81,
       "fund_size_date": "2026-09-30",
@@ -5853,7 +5853,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.3,
       "limit_amount": null,
-      "tracking_error": 2.1,
+      "tracking_error": 2.11,
       "history": [
         {
           "date": "2026-12-22",
@@ -6107,7 +6107,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.88,
       "limit_amount": 10.0,
-      "tracking_error": null,
+      "tracking_error": 2.29,
       "history": [
         {
           "date": "2026-12-22",
@@ -6179,7 +6179,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.15,
       "limit_amount": 10.0,
-      "tracking_error": 2.03,
+      "tracking_error": 2.04,
       "history": [
         {
           "date": "2026-12-22",
@@ -6306,7 +6306,7 @@
       "sales_fee": 0.4,
       "fee_total": 1.05,
       "limit_amount": 10.0,
-      "tracking_error": 2.03,
+      "tracking_error": 2.04,
       "history": [
         {
           "date": "2026-12-22",
@@ -6546,11 +6546,11 @@
       "nav": 1.6094,
       "nav_date": "2026-12-22",
       "nav_chg": -1.22,
-      "return_1m": 10.29,
-      "return_6m": -9.06,
-      "return_1y": 3.86,
-      "return_3y": 48.96,
-      "return_since": 62.93,
+      "return_1m": 8.94,
+      "return_6m": -10.01,
+      "return_1y": 2.12,
+      "return_3y": 47.14,
+      "return_since": 60.94,
       "inception_date": "2023-09-24",
       "fund_size": 11.09,
       "fund_size_date": "2026-09-30",
@@ -7830,7 +7830,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.76,
       "history": [
         {
           "date": "2026-12-22",
@@ -8958,7 +8958,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.28,
       "history": [
         {
           "date": "2026-12-22",
@@ -9269,7 +9269,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.25,
       "limit_amount": null,
-      "tracking_error": 1.28,
+      "tracking_error": 1.27,
       "history": [
         {
           "date": "2026-12-22",
@@ -9523,7 +9523,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.7,
       "limit_amount": 50.0,
-      "tracking_error": 1.51,
+      "tracking_error": 1.5,
       "history": [
         {
           "date": "2026-12-22",
@@ -9650,7 +9650,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.7,
       "limit_amount": null,
-      "tracking_error": 1.22,
+      "tracking_error": 1.21,
       "history": [
         {
           "date": "2026-12-22",
@@ -9777,7 +9777,7 @@
       "sales_fee": 0.3,
       "fee_total": 1.5,
       "limit_amount": 50.0,
-      "tracking_error": 1.51,
+      "tracking_error": 1.5,
       "history": [
         {
           "date": "2026-12-22",
@@ -10158,7 +10158,7 @@
       "sales_fee": 0.3,
       "fee_total": 0.95,
       "limit_amount": 10.0,
-      "tracking_error": 1.62,
+      "tracking_error": 1.61,
       "history": [
         {
           "date": "2026-12-22",
@@ -10271,9 +10271,9 @@
       "nav": 0.241,
       "nav_date": "2026-12-22",
       "nav_chg": -0.37,
-      "return_1m": 5.73,
+      "return_1m": 5.33,
       "return_6m": -1.59,
-      "return_1y": 8.48,
+      "return_1y": 7.49,
       "return_3y": 48.95,
       "return_since": 65.64,
       "inception_date": "2023-04-05",
@@ -10285,7 +10285,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.85,
       "limit_amount": null,
-      "tracking_error": 1.33,
+      "tracking_error": 1.32,
       "history": [
         {
           "date": "2026-12-22",
@@ -10398,9 +10398,9 @@
       "nav": 0.241,
       "nav_date": "2026-12-22",
       "nav_chg": -0.37,
-      "return_1m": 5.73,
+      "return_1m": 5.33,
       "return_6m": -1.59,
-      "return_1y": 8.48,
+      "return_1y": 7.49,
       "return_3y": 48.95,
       "return_since": 65.64,
       "inception_date": "2023-04-05",
@@ -10412,7 +10412,7 @@
       "sales_fee": 0.0,
       "fee_total": 1.85,
       "limit_amount": null,
-      "tracking_error": 1.33,
+      "tracking_error": 1.32,
       "history": [
         {
           "date": "2026-12-22",
@@ -10793,7 +10793,7 @@
       "sales_fee": 0.0,
       "fee_total": 2.5,
       "limit_amount": null,
-      "tracking_error": 0.9,
+      "tracking_error": 0.89,
       "history": [
         {
           "date": "2026-12-22",
@@ -11672,7 +11672,7 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-23 14:26:08",
+    "last_checked": "2026-12-23 23:38:35",
     "last_sent": null,
     "last_error": null,
     "last_change_count": 0
