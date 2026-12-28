@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 23:40:59",
-  "updated_at": "2026-12-27 23:40:59",
+  "generated_at": "2026-12-28 07:25:05",
+  "updated_at": "2026-12-28 07:25:05",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 90,
   "funds": [
@@ -281,7 +281,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": 2.29,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -1292,7 +1292,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": 0.99,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -1730,7 +1730,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": 1.7,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -2218,7 +2218,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.52,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -2945,7 +2945,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.62,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -4409,7 +4409,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": 1.63,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -4912,7 +4912,7 @@
       "sales_fee": 0.18,
       "fee_total": 0.86,
       "limit_amount": null,
-      "tracking_error": 1.01,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -6177,7 +6177,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.88,
       "limit_amount": 10.0,
-      "tracking_error": 2.32,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -7910,7 +7910,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.45,
       "limit_amount": null,
-      "tracking_error": 1.76,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -8395,10 +8395,10 @@
       "name": "华夏标普500ETF发起式联接(QDII)A(美元)",
       "index_key": "sp500",
       "status": "暂停",
-      "redeem": "开放",
+      "redeem": "暂停",
       "nav": 0.2467,
-      "nav_date": "2026-12-24",
-      "nav_chg": 0.69,
+      "nav_date": "2026-12-25",
+      "nav_chg": 0.0,
       "return_1m": 3.14,
       "return_6m": 1.4,
       "return_1y": 8.34,
@@ -8415,6 +8415,11 @@
       "limit_amount": null,
       "tracking_error": 0.8,
       "history": [
+        {
+          "date": "2026-12-25",
+          "status": "暂停",
+          "redeem": "暂停"
+        },
         {
           "date": "2026-12-24",
           "status": "暂停",
@@ -8507,11 +8512,6 @@
         },
         {
           "date": "2026-11-30",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-11-27",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -9048,7 +9048,7 @@
       "sales_fee": 0.0,
       "fee_total": 0.56,
       "limit_amount": null,
-      "tracking_error": 1.28,
+      "tracking_error": null,
       "history": [
         {
           "date": "2026-12-24",
@@ -11127,6 +11127,14 @@
   ],
   "recent_changes": [
     {
+      "date": "2026-12-25",
+      "field": "redeem",
+      "old_val": "开放",
+      "new_val": "暂停",
+      "code": "018066",
+      "name": "华夏标普500ETF发起式联接(QDII)A(美元)"
+    },
+    {
       "date": "2026-12-18",
       "field": "status",
       "old_val": null,
@@ -11324,9 +11332,9 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-27 23:40:59",
+    "last_checked": "2026-12-28 07:25:05",
     "last_sent": null,
     "last_error": null,
-    "last_change_count": 0
+    "last_change_count": 1
   }
 }
