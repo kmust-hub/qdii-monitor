@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29 20:24:57",
-  "updated_at": "2026-12-29 20:24:57",
+  "generated_at": "2026-12-30 07:32:07",
+  "updated_at": "2026-12-30 07:32:07",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 90,
   "funds": [
@@ -8461,9 +8461,9 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2463,
-      "nav_date": "2026-12-28",
-      "nav_chg": -0.16,
+      "nav": 0.2456,
+      "nav_date": "2026-12-29",
+      "nav_chg": -0.28,
       "return_1m": 1.65,
       "return_6m": 1.27,
       "return_1y": 8.17,
@@ -8480,6 +8480,11 @@
       "limit_amount": null,
       "tracking_error": 0.8,
       "history": [
+        {
+          "date": "2026-12-29",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-28",
           "status": "暂停",
@@ -8574,11 +8579,6 @@
           "date": "2026-12-02",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-12-01",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -8600,10 +8600,10 @@
       "fund_size": 1.65,
       "fund_size_date": "2026-09-30",
       "buy_fee": 0.0,
-      "mgmt_fee": 0.6,
-      "custody_fee": 0.15,
-      "sales_fee": 0.3,
-      "fee_total": 1.05,
+      "mgmt_fee": null,
+      "custody_fee": null,
+      "sales_fee": null,
+      "fee_total": 0.0,
       "limit_amount": 100.0,
       "tracking_error": 2.27,
       "history": [
@@ -11847,9 +11847,9 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-29 20:24:57",
+    "last_checked": "2026-12-30 07:32:07",
     "last_sent": null,
     "last_error": null,
-    "last_change_count": 82
+    "last_change_count": 0
   }
 }
