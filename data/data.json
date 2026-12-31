@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30 19:56:03",
-  "updated_at": "2026-12-30 19:56:03",
+  "generated_at": "2026-12-31 07:26:36",
+  "updated_at": "2026-12-31 07:26:36",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 90,
   "funds": [
@@ -391,9 +391,9 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.908,
-      "nav_date": "2026-12-29",
-      "nav_chg": -0.71,
+      "nav": 1.8931,
+      "nav_date": "2026-12-30",
+      "nav_chg": -0.78,
       "return_1m": 4.07,
       "return_6m": -7.79,
       "return_1y": 4.55,
@@ -411,6 +411,11 @@
       "tracking_error": 2.56,
       "history": [
         {
+          "date": "2026-12-30",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-29",
           "status": "暂停",
           "redeem": "开放"
@@ -504,11 +509,6 @@
           "date": "2026-12-03",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-12-02",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -518,9 +518,9 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2859,
-      "nav_date": "2026-12-29",
-      "nav_chg": -0.56,
+      "nav": 0.2841,
+      "nav_date": "2026-12-30",
+      "nav_chg": -0.63,
       "return_1m": 3.77,
       "return_6m": -6.14,
       "return_1y": 9.79,
@@ -538,6 +538,11 @@
       "tracking_error": 1.34,
       "history": [
         {
+          "date": "2026-12-30",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-29",
           "status": "暂停",
           "redeem": "开放"
@@ -631,11 +636,6 @@
           "date": "2026-12-03",
           "status": "暂停",
           "redeem": "开放"
-        },
-        {
-          "date": "2026-12-02",
-          "status": "暂停",
-          "redeem": "开放"
         }
       ]
     },
@@ -645,9 +645,9 @@
       "index_key": "nasdaq100",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 1.8812,
-      "nav_date": "2026-12-29",
-      "nav_chg": -0.72,
+      "nav": 1.8666,
+      "nav_date": "2026-12-30",
+      "nav_chg": -0.78,
       "return_1m": 4.04,
       "return_6m": -7.93,
       "return_1y": 4.24,
@@ -665,6 +665,11 @@
       "tracking_error": 2.56,
       "history": [
         {
+          "date": "2026-12-30",
+          "status": "暂停",
+          "redeem": "开放"
+        },
+        {
           "date": "2026-12-29",
           "status": "暂停",
           "redeem": "开放"
@@ -756,11 +761,6 @@
         },
         {
           "date": "2026-12-03",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-12-02",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -7228,10 +7228,10 @@
       "fund_size": 17.41,
       "fund_size_date": "2026-09-30",
       "buy_fee": 1.5,
-      "mgmt_fee": 0.5,
-      "custody_fee": 0.1,
-      "sales_fee": 0.0,
-      "fee_total": 2.1,
+      "mgmt_fee": null,
+      "custody_fee": null,
+      "sales_fee": null,
+      "fee_total": 1.5,
       "limit_amount": null,
       "tracking_error": 1.28,
       "history": [
@@ -8486,9 +8486,9 @@
       "index_key": "sp500",
       "status": "暂停",
       "redeem": "开放",
-      "nav": 0.2456,
-      "nav_date": "2026-12-29",
-      "nav_chg": -0.28,
+      "nav": 0.2437,
+      "nav_date": "2026-12-30",
+      "nav_chg": -0.77,
       "return_1m": 1.36,
       "return_6m": -0.12,
       "return_1y": 8.24,
@@ -8505,6 +8505,11 @@
       "limit_amount": null,
       "tracking_error": 0.8,
       "history": [
+        {
+          "date": "2026-12-30",
+          "status": "暂停",
+          "redeem": "开放"
+        },
         {
           "date": "2026-12-29",
           "status": "暂停",
@@ -8597,11 +8602,6 @@
         },
         {
           "date": "2026-12-03",
-          "status": "暂停",
-          "redeem": "开放"
-        },
-        {
-          "date": "2026-12-02",
           "status": "暂停",
           "redeem": "开放"
         }
@@ -9135,8 +9135,8 @@
       "buy_fee": 0.0,
       "mgmt_fee": 0.36,
       "custody_fee": 0.2,
-      "sales_fee": 0.0,
-      "fee_total": 0.56,
+      "sales_fee": 0.2,
+      "fee_total": 0.76,
       "limit_amount": null,
       "tracking_error": null,
       "history": [
@@ -9727,7 +9727,7 @@
       "custody_fee": 0.2,
       "sales_fee": 0.0,
       "fee_total": 2.7,
-      "limit_amount": 50.0,
+      "limit_amount": 10.0,
       "tracking_error": 1.5,
       "history": [
         {
@@ -11877,9 +11877,9 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2026-12-30 19:56:03",
+    "last_checked": "2026-12-31 07:26:36",
     "last_sent": null,
     "last_error": null,
-    "last_change_count": 2
+    "last_change_count": 1
   }
 }
