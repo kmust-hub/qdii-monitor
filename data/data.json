@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 20:27:58",
-  "updated_at": "2027-01-01 20:27:58",
+  "generated_at": "2027-01-02 07:11:00",
+  "updated_at": "2027-01-02 07:11:00",
   "source": "公开基金数据接口（东方财富 / 天天基金）",
   "fund_count": 90,
   "funds": [
@@ -1297,7 +1297,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.76,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 0.99,
       "history": [
         {
           "date": "2026-12-30",
@@ -3010,7 +3010,7 @@
       "sales_fee": 0.15,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.62,
       "history": [
         {
           "date": "2026-12-30",
@@ -4494,7 +4494,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.6,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.63,
       "history": [
         {
           "date": "2026-12-30",
@@ -5002,7 +5002,7 @@
       "sales_fee": 0.18,
       "fee_total": 0.86,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.0,
       "history": [
         {
           "date": "2026-12-30",
@@ -8020,7 +8020,7 @@
       "sales_fee": 0.2,
       "fee_total": 0.65,
       "limit_amount": null,
-      "tracking_error": null,
+      "tracking_error": 1.76,
       "history": [
         {
           "date": "2026-12-30",
@@ -8395,11 +8395,11 @@
       "inception_date": "2023-05-09",
       "fund_size": 3.27,
       "fund_size_date": "2026-09-30",
-      "buy_fee": 1.5,
+      "buy_fee": 0.0,
       "mgmt_fee": 0.6,
       "custody_fee": 0.15,
       "sales_fee": 0.0,
-      "fee_total": 2.25,
+      "fee_total": 0.75,
       "limit_amount": 100.0,
       "tracking_error": 2.27,
       "history": [
@@ -11907,7 +11907,7 @@
   "notify": {
     "enabled": false,
     "emails": [],
-    "last_checked": "2027-01-01 20:27:58",
+    "last_checked": "2027-01-02 07:11:00",
     "last_sent": null,
     "last_error": null,
     "last_change_count": 0
